@@ -35,6 +35,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ALOS3,BRL,26.2065,yahoo:ALOS3.SA
 2026-09,ALOS3,BRL,29.243,yahoo:ALOS3.SA
 2026-10,ALOS3,BRL,23.5,yahoo:ALOS3.SA
+2026-11,ALOS3,BRL,29.9698,yahoo:ALOS3.SA (atualização automática; conferido)
 2015-02,ABEV3,BRL,11.5239,yahoo:ABEV3.SA
 2015-03,ABEV3,BRL,11.6884,yahoo:ABEV3.SA
 2015-04,ABEV3,BRL,11.9857,yahoo:ABEV3.SA
@@ -176,6 +177,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ABEV3,BRL,14.9609,yahoo:ABEV3.SA
 2026-09,ABEV3,BRL,15.36,yahoo:ABEV3.SA
 2026-10,ABEV3,BRL,14.6,yahoo:ABEV3.SA
+2026-11,ABEV3,BRL,16.02,yahoo:ABEV3.SA (atualização automática; conferido)
 2021-04,ASAI3,BRL,15.4224,yahoo:ASAI3.SA
 2021-05,ASAI3,BRL,17.0544,yahoo:ASAI3.SA
 2021-06,ASAI3,BRL,16.4996,yahoo:ASAI3.SA
@@ -243,6 +245,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ASAI3,BRL,8.44,yahoo:ASAI3.SA
 2026-09,ASAI3,BRL,10.93,yahoo:ASAI3.SA
 2026-10,ASAI3,BRL,7.88,yahoo:ASAI3.SA
+2026-11,ASAI3,BRL,11.37,yahoo:ASAI3.SA (atualização automática; conferido)
 2022-04,AURE3,BRL,11.4037,yahoo:AURE3.SA
 2022-05,AURE3,BRL,10.9347,yahoo:AURE3.SA
 2022-06,AURE3,BRL,10.6684,yahoo:AURE3.SA
@@ -298,6 +301,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AURE3,BRL,11.19,yahoo:AURE3.SA
 2026-09,AURE3,BRL,13.02,yahoo:AURE3.SA
 2026-10,AURE3,BRL,10.87,yahoo:AURE3.SA
+2026-11,AURE3,BRL,13.28,yahoo:AURE3.SA (atualização automática; conferido)
 2025-12,AXIA3,BRL,50.61,yahoo:AXIA3.SA
 2026-01,AXIA3,BRL,54.37,yahoo:AXIA3.SA
 2026-02,AXIA3,BRL,61.27,yahoo:AXIA3.SA
@@ -309,6 +313,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AXIA3,BRL,53.12,yahoo:AXIA3.SA
 2026-09,AXIA3,BRL,55.35,yahoo:AXIA3.SA
 2026-10,AXIA3,BRL,47.43,yahoo:AXIA3.SA
+2026-11,AXIA3,BRL,50.97,yahoo:AXIA3.SA (atualização automática; conferido)
 2024-09,AZZA3,BRL,37.6693,yahoo:AZZA3.SA
 2024-10,AZZA3,BRL,36.8386,yahoo:AZZA3.SA
 2024-11,AZZA3,BRL,32.7742,yahoo:AZZA3.SA
@@ -335,6 +340,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AZZA3,BRL,14.86,yahoo:AZZA3.SA
 2026-09,AZZA3,BRL,17.38,yahoo:AZZA3.SA
 2026-10,AZZA3,BRL,14.33,yahoo:AZZA3.SA
+2026-11,AZZA3,BRL,16.79,yahoo:AZZA3.SA (atualização automática; conferido)
 2018-04,B3SA3,BRL,6.00174,yahoo:B3SA3.SA
 2018-05,B3SA3,BRL,5.16434,yahoo:B3SA3.SA
 2018-06,B3SA3,BRL,4.90491,yahoo:B3SA3.SA
@@ -438,6 +444,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,B3SA3,BRL,16.0205,yahoo:B3SA3.SA
 2026-09,B3SA3,BRL,18.34,yahoo:B3SA3.SA
 2026-10,B3SA3,BRL,13.43,yahoo:B3SA3.SA
+2026-11,B3SA3,BRL,17.25,yahoo:B3SA3.SA (atualização automática; conferido)
 2015-02,BBSE3,BRL,12.2617,yahoo:BBSE3.SA; retorno oficial B3 (provento ausente ou duplicado no Yahoo)
 2015-03,BBSE3,BRL,12.5324,yahoo:BBSE3.SA
 2015-04,BBSE3,BRL,13.4169,yahoo:BBSE3.SA
@@ -579,6 +586,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BBSE3,BRL,40.4,yahoo:BBSE3.SA
 2026-09,BBSE3,BRL,39.18,yahoo:BBSE3.SA
 2026-10,BBSE3,BRL,41.32,yahoo:BBSE3.SA
+2026-11,BBSE3,BRL,38.16,yahoo:BBSE3.SA (atualização automática; conferido)
 2013-05,BBDC3,BRL,6.65853,yahoo:BBDC3.SA
 2013-06,BBDC3,BRL,5.74551,yahoo:BBDC3.SA
 2013-07,BBDC3,BRL,5.80538,yahoo:BBDC3.SA
@@ -741,6 +749,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BBDC3,BRL,14.8766,yahoo:BBDC3.SA
 2026-09,BBDC3,BRL,15.9243,yahoo:BBDC3.SA
 2026-10,BBDC3,BRL,12.71,yahoo:BBDC3.SA
+2026-11,BBDC3,BRL,14.6503,yahoo:BBDC3.SA (atualização automática; conferido)
 2011-04,BBDC4,BRL,5.00884,yahoo:BBDC4.SA
 2011-05,BBDC4,BRL,4.94895,yahoo:BBDC4.SA
 2011-06,BBDC4,BRL,5.08826,yahoo:BBDC4.SA
@@ -928,6 +937,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BBDC4,BRL,16.8681,yahoo:BBDC4.SA
 2026-09,BBDC4,BRL,18.1832,yahoo:BBDC4.SA
 2026-10,BBDC4,BRL,13.86,yahoo:BBDC4.SA
+2026-11,BBDC4,BRL,16.0725,yahoo:BBDC4.SA (atualização automática; conferido)
 2022-01,BRAP4,BRL,15.7734,yahoo:BRAP4.SA
 2022-02,BRAP4,BRL,17.7076,yahoo:BRAP4.SA
 2022-03,BRAP4,BRL,19.4477,yahoo:BRAP4.SA
@@ -986,6 +996,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BRAP4,BRL,22,yahoo:BRAP4.SA
 2026-09,BRAP4,BRL,20.23,yahoo:BRAP4.SA
 2026-10,BRAP4,BRL,18.27,yahoo:BRAP4.SA
+2026-11,BRAP4,BRL,17.4145,yahoo:BRAP4.SA (atualização automática; conferido)
 2006-01,BBAS3,BRL,2.36255,yahoo:BBAS3.SA
 2006-02,BBAS3,BRL,2.40711,yahoo:BBAS3.SA
 2006-03,BBAS3,BRL,2.44858,yahoo:BBAS3.SA
@@ -1236,6 +1247,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BBAS3,BRL,20.6371,yahoo:BBAS3.SA
 2026-09,BBAS3,BRL,23.07,yahoo:BBAS3.SA
 2026-10,BBAS3,BRL,16.47,yahoo:BBAS3.SA
+2026-11,BBAS3,BRL,16.68,yahoo:BBAS3.SA (atualização automática; conferido)
 2024-10,BRAV3,BRL,16.8771,yahoo:BRAV3.SA
 2024-11,BRAV3,BRL,19.7595,yahoo:BRAV3.SA
 2024-12,BRAV3,BRL,23.3775,yahoo:BRAV3.SA
@@ -1261,6 +1273,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BRAV3,BRL,17.13,yahoo:BRAV3.SA
 2026-09,BRAV3,BRL,18.12,yahoo:BRAV3.SA
 2026-10,BRAV3,BRL,18.42,yahoo:BRAV3.SA
+2026-11,BRAV3,BRL,13.1,yahoo:BRAV3.SA (atualização automática; conferido)
 2019-12,BPAC11,BRL,16.0408,yahoo:BPAC11.SA
 2020-01,BPAC11,BRL,15.8885,yahoo:BPAC11.SA
 2020-02,BPAC11,BRL,14.0787,yahoo:BPAC11.SA
@@ -1344,6 +1357,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BPAC11,BRL,54.71,yahoo:BPAC11.SA
 2026-09,BPAC11,BRL,64.1,yahoo:BPAC11.SA
 2026-10,BPAC11,BRL,51.52,yahoo:BPAC11.SA
+2026-11,BPAC11,BRL,61.15,yahoo:BPAC11.SA (atualização automática; conferido)
 2021-05,CXSE3,BRL,8.12269,yahoo:CXSE3.SA
 2021-06,CXSE3,BRL,8.6382,yahoo:CXSE3.SA
 2021-07,CXSE3,BRL,7.24366,yahoo:CXSE3.SA
@@ -1410,6 +1424,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CXSE3,BRL,19.34,yahoo:CXSE3.SA
 2026-09,CXSE3,BRL,19.88,yahoo:CXSE3.SA
 2026-10,CXSE3,BRL,21.38,yahoo:CXSE3.SA
+2026-11,CXSE3,BRL,20.9327,yahoo:CXSE3.SA (atualização automática; conferido)
 2019-12,CEAB3,BRL,16.2121,yahoo:CEAB3.SA
 2020-01,CEAB3,BRL,14.6661,yahoo:CEAB3.SA
 2020-02,CEAB3,BRL,13.9787,yahoo:CEAB3.SA
@@ -1493,6 +1508,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CEAB3,BRL,8.32,yahoo:CEAB3.SA
 2026-09,CEAB3,BRL,10.03,yahoo:CEAB3.SA
 2026-10,CEAB3,BRL,6.55,yahoo:CEAB3.SA
+2026-11,CEAB3,BRL,9.17,yahoo:CEAB3.SA (atualização automática; conferido)
 2022-04,CMIG4,BRL,5.33794,yahoo:CMIG4.SA
 2022-05,CMIG4,BRL,5.81883,yahoo:CMIG4.SA
 2022-06,CMIG4,BRL,5.26402,yahoo:CMIG4.SA
@@ -1548,6 +1564,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CMIG4,BRL,10.6341,yahoo:CMIG4.SA
 2026-09,CMIG4,BRL,11.16,yahoo:CMIG4.SA
 2026-10,CMIG4,BRL,10.07,yahoo:CMIG4.SA
+2026-11,CMIG4,BRL,11.47,yahoo:CMIG4.SA (atualização automática; conferido)
 2019-11,COGN3,BRL,8.71327,yahoo:COGN3.SA
 2019-12,COGN3,BRL,9.71636,yahoo:COGN3.SA
 2020-01,COGN3,BRL,9.87788,yahoo:COGN3.SA
@@ -1632,6 +1649,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,COGN3,BRL,2.3,yahoo:COGN3.SA
 2026-09,COGN3,BRL,2.32,yahoo:COGN3.SA
 2026-10,COGN3,BRL,1.58,yahoo:COGN3.SA
+2026-11,COGN3,BRL,1.99,yahoo:COGN3.SA (atualização automática; conferido)
 2025-05,CPLE3,BRL,10.76,yahoo:CPLE3.SA
 2025-06,CPLE3,BRL,10.76,yahoo:CPLE3.SA
 2025-07,CPLE3,BRL,10.1878,yahoo:CPLE3.SA
@@ -1650,6 +1668,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CPLE3,BRL,14.95,yahoo:CPLE3.SA
 2026-09,CPLE3,BRL,16,yahoo:CPLE3.SA
 2026-10,CPLE3,BRL,14.32,yahoo:CPLE3.SA
+2026-11,CPLE3,BRL,16.52,yahoo:CPLE3.SA (atualização automática; conferido)
 2014-11,CSAN3,BRL,5.83845,yahoo:CSAN3.SA
 2014-12,CSAN3,BRL,5.29683,yahoo:CSAN3.SA
 2015-01,CSAN3,BRL,4.50369,yahoo:CSAN3.SA
@@ -1794,6 +1813,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CSAN3,BRL,3.9,yahoo:CSAN3.SA
 2026-09,CSAN3,BRL,3.96,yahoo:CSAN3.SA
 2026-10,CSAN3,BRL,2.33,yahoo:CSAN3.SA
+2026-11,CSAN3,BRL,3.95,yahoo:CSAN3.SA (atualização automática; conferido)
 2015-05,CPFE3,BRL,9.88895,yahoo:CPFE3.SA
 2015-06,CPFE3,BRL,9.79686,yahoo:CPFE3.SA
 2015-07,CPFE3,BRL,9.86337,yahoo:CPFE3.SA
@@ -1932,6 +1952,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CPFE3,BRL,44.54,yahoo:CPFE3.SA
 2026-09,CPFE3,BRL,45.51,yahoo:CPFE3.SA
 2026-10,CPFE3,BRL,41.9,yahoo:CPFE3.SA
+2026-11,CPFE3,BRL,44.55,yahoo:CPFE3.SA (atualização automática; conferido)
 2021-03,CMIN3,BRL,4.81151,yahoo:CMIN3.SA
 2021-04,CMIN3,BRL,5.49213,yahoo:CMIN3.SA
 2021-05,CMIN3,BRL,4.94051,yahoo:CMIN3.SA
@@ -2000,6 +2021,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CMIN3,BRL,5.92,yahoo:CMIN3.SA
 2026-09,CMIN3,BRL,5.01,yahoo:CMIN3.SA
 2026-10,CMIN3,BRL,4.86,yahoo:CMIN3.SA
+2026-11,CMIN3,BRL,5.29,yahoo:CMIN3.SA (atualização automática; conferido)
 2020-10,CURY3,BRL,6.69973,yahoo:CURY3.SA
 2020-11,CURY3,BRL,7.0164,yahoo:CURY3.SA
 2020-12,CURY3,BRL,6.45757,yahoo:CURY3.SA
@@ -2073,6 +2095,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CURY3,BRL,32.6,yahoo:CURY3.SA
 2026-09,CURY3,BRL,27.74,yahoo:CURY3.SA
 2026-10,CURY3,BRL,25.9,yahoo:CURY3.SA
+2026-11,CURY3,BRL,29.5256,yahoo:CURY3.SA (atualização automática; conferido)
 2013-05,CYRE3,BRL,9.68976,yahoo:CYRE3.SA
 2013-06,CYRE3,BRL,8.77778,yahoo:CYRE3.SA
 2013-07,CYRE3,BRL,9.28507,yahoo:CYRE3.SA
@@ -2235,6 +2258,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CYRE3,BRL,24.29,yahoo:CYRE3.SA
 2026-09,CYRE3,BRL,27.18,yahoo:CYRE3.SA
 2026-10,CYRE3,BRL,17.09,yahoo:CYRE3.SA
+2026-11,CYRE3,BRL,22.99,yahoo:CYRE3.SA (atualização automática; conferido)
 2011-09,DIRR3,BRL,1.2798,yahoo:DIRR3.SA
 2011-10,DIRR3,BRL,1.19736,yahoo:DIRR3.SA
 2011-11,DIRR3,BRL,1.17773,yahoo:DIRR3.SA
@@ -2417,6 +2441,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,DIRR3,BRL,11.12,yahoo:DIRR3.SA
 2026-09,DIRR3,BRL,10.11,yahoo:DIRR3.SA
 2026-10,DIRR3,BRL,8.06,yahoo:DIRR3.SA
+2026-11,DIRR3,BRL,10.17,yahoo:DIRR3.SA (atualização automática; conferido)
 2025-12,EMBJ3,BRL,88.0774,yahoo:EMBJ3.SA
 2026-01,EMBJ3,BRL,96.3781,yahoo:EMBJ3.SA
 2026-02,EMBJ3,BRL,91.8748,yahoo:EMBJ3.SA
@@ -2428,6 +2453,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,EMBJ3,BRL,93.2846,yahoo:EMBJ3.SA
 2026-09,EMBJ3,BRL,97.31,yahoo:EMBJ3.SA
 2026-10,EMBJ3,BRL,99.62,yahoo:EMBJ3.SA
+2026-11,EMBJ3,BRL,107.02,yahoo:EMBJ3.SA (atualização automática; conferido)
 2022-04,ENGI11,BRL,35.6946,yahoo:ENGI11.SA
 2022-05,ENGI11,BRL,33.1471,yahoo:ENGI11.SA
 2022-06,ENGI11,BRL,30.2325,yahoo:ENGI11.SA
@@ -2483,6 +2509,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ENGI11,BRL,48,yahoo:ENGI11.SA
 2026-09,ENGI11,BRL,52.97,yahoo:ENGI11.SA
 2026-10,ENGI11,BRL,44.29,yahoo:ENGI11.SA
+2026-11,ENGI11,BRL,56,yahoo:ENGI11.SA (atualização automática; conferido)
 2015-10,ENEV3,BRL,4.5,yahoo:ENEV3.SA
 2015-11,ENEV3,BRL,3.75,yahoo:ENEV3.SA
 2015-12,ENEV3,BRL,3.5,yahoo:ENEV3.SA
@@ -2616,6 +2643,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ENEV3,BRL,26.21,yahoo:ENEV3.SA
 2026-09,ENEV3,BRL,27.87,yahoo:ENEV3.SA
 2026-10,ENEV3,BRL,25.7,yahoo:ENEV3.SA
+2026-11,ENEV3,BRL,29.92,yahoo:ENEV3.SA (atualização automática; conferido)
 2024-06,EQTL3,BRL,28.7787,yahoo:EQTL3.SA
 2024-07,EQTL3,BRL,30.6073,yahoo:EQTL3.SA
 2024-08,EQTL3,BRL,32.0701,yahoo:EQTL3.SA
@@ -2645,6 +2673,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,EQTL3,BRL,36.67,yahoo:EQTL3.SA
 2026-09,EQTL3,BRL,40.65,yahoo:EQTL3.SA
 2026-10,EQTL3,BRL,32.6,yahoo:EQTL3.SA
+2026-11,EQTL3,BRL,38.85,yahoo:EQTL3.SA (atualização automática; conferido)
 2010-01,FLRY3,BRL,4.76533,yahoo:FLRY3.SA
 2010-02,FLRY3,BRL,4.88758,yahoo:FLRY3.SA
 2010-03,FLRY3,BRL,4.64553,yahoo:FLRY3.SA
@@ -2847,6 +2876,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,FLRY3,BRL,19.68,yahoo:FLRY3.SA
 2026-09,FLRY3,BRL,22.79,yahoo:FLRY3.SA
 2026-10,FLRY3,BRL,20.47,yahoo:FLRY3.SA
+2026-11,FLRY3,BRL,24.08,yahoo:FLRY3.SA (atualização automática; conferido)
 2011-09,GGBR4,BRL,6.00699,yahoo:GGBR4.SA
 2011-10,GGBR4,BRL,7.0644,yahoo:GGBR4.SA
 2011-11,GGBR4,BRL,6.12611,yahoo:GGBR4.SA
@@ -3029,6 +3059,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,GGBR4,BRL,23.74,yahoo:GGBR4.SA
 2026-09,GGBR4,BRL,24.27,yahoo:GGBR4.SA
 2026-10,GGBR4,BRL,25.13,yahoo:GGBR4.SA
+2026-11,GGBR4,BRL,26.6407,yahoo:GGBR4.SA (atualização automática; conferido)
 2006-07,GOAU4,BRL,6.49407,yahoo:GOAU4.SA
 2006-08,GOAU4,BRL,6.16427,yahoo:GOAU4.SA
 2006-09,GOAU4,BRL,5.80214,yahoo:GOAU4.SA
@@ -3273,6 +3304,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,GOAU4,BRL,10.39,yahoo:GOAU4.SA
 2026-09,GOAU4,BRL,10.94,yahoo:GOAU4.SA
 2026-10,GOAU4,BRL,11.11,yahoo:GOAU4.SA
+2026-11,GOAU4,BRL,12.1404,yahoo:GOAU4.SA (atualização automática; conferido)
 2018-05,HAPV3,BRL,87.8631,yahoo:HAPV3.SA
 2018-06,HAPV3,BRL,87.5409,yahoo:HAPV3.SA
 2018-07,HAPV3,BRL,82.4742,yahoo:HAPV3.SA
@@ -3375,6 +3407,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,HAPV3,BRL,6.61,yahoo:HAPV3.SA
 2026-09,HAPV3,BRL,6.67,yahoo:HAPV3.SA
 2026-10,HAPV3,BRL,4.2,yahoo:HAPV3.SA
+2026-11,HAPV3,BRL,7.32,yahoo:HAPV3.SA (atualização automática; conferido)
 2011-12,HYPE3,BRL,5.41076,yahoo:HYPE3.SA
 2012-01,HYPE3,BRL,6.76027,yahoo:HYPE3.SA
 2012-02,HYPE3,BRL,7.11675,yahoo:HYPE3.SA
@@ -3554,6 +3587,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,HYPE3,BRL,21.4683,yahoo:HYPE3.SA
 2026-09,HYPE3,BRL,24.48,yahoo:HYPE3.SA
 2026-10,HYPE3,BRL,21.27,yahoo:HYPE3.SA
+2026-11,HYPE3,BRL,25.13,yahoo:HYPE3.SA (atualização automática; conferido)
 2021-12,IGTI11,BRL,16.1072,yahoo:IGTI11.SA
 2022-01,IGTI11,BRL,17.5282,yahoo:IGTI11.SA
 2022-02,IGTI11,BRL,16.7868,yahoo:IGTI11.SA
@@ -3613,6 +3647,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,IGTI11,BRL,24.4002,yahoo:IGTI11.SA
 2026-09,IGTI11,BRL,26.877,yahoo:IGTI11.SA
 2026-10,IGTI11,BRL,21.79,yahoo:IGTI11.SA
+2026-11,IGTI11,BRL,25.13,yahoo:IGTI11.SA (atualização automática; conferido)
 2024-12,ISAE4,BRL,19.3303,yahoo:ISAE4.SA
 2025-01,ISAE4,BRL,20.6879,yahoo:ISAE4.SA
 2025-02,ISAE4,BRL,20.8382,yahoo:ISAE4.SA
@@ -3636,6 +3671,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ISAE4,BRL,26.4622,yahoo:ISAE4.SA
 2026-09,ISAE4,BRL,27.4161,yahoo:ISAE4.SA
 2026-10,ISAE4,BRL,24.76,yahoo:ISAE4.SA
+2026-11,ISAE4,BRL,27.6026,yahoo:ISAE4.SA (atualização automática; conferido)
 2011-05,ITSA4,BRL,1.90896,yahoo:ITSA4.SA
 2011-06,ITSA4,BRL,1.94035,yahoo:ITSA4.SA
 2011-07,ITSA4,BRL,1.66038,yahoo:ITSA4.SA
@@ -3822,6 +3858,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ITSA4,BRL,13.0758,yahoo:ITSA4.SA
 2026-09,ITSA4,BRL,14.6,yahoo:ITSA4.SA
 2026-10,ITSA4,BRL,12.45,yahoo:ITSA4.SA
+2026-11,ITSA4,BRL,14.45,yahoo:ITSA4.SA (atualização automática; conferido)
 2009-06,ITUB4,BRL,4.84227,yahoo:ITUB4.SA
 2009-07,ITUB4,BRL,5.23354,yahoo:ITUB4.SA
 2009-08,ITUB4,BRL,5.51303,yahoo:ITUB4.SA; retorno oficial B3 (provento ausente ou duplicado no Yahoo)
@@ -4031,6 +4068,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ITUB4,BRL,39.4856,yahoo:ITUB4.SA
 2026-09,ITUB4,BRL,44.2618,yahoo:ITUB4.SA
 2026-10,ITUB4,BRL,38.69,yahoo:ITUB4.SA
+2026-11,ITUB4,BRL,43.8406,yahoo:ITUB4.SA (atualização automática; conferido)
 2014-02,KLBN11,BRL,5.96624,yahoo:KLBN11.SA
 2014-03,KLBN11,BRL,6.04052,yahoo:KLBN11.SA
 2014-04,KLBN11,BRL,6.07166,yahoo:KLBN11.SA
@@ -4184,6 +4222,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,KLBN11,BRL,18.9,yahoo:KLBN11.SA
 2026-09,KLBN11,BRL,18.11,yahoo:KLBN11.SA
 2026-10,KLBN11,BRL,17.2,yahoo:KLBN11.SA
+2026-11,KLBN11,BRL,16.76,yahoo:KLBN11.SA (atualização automática; conferido)
 2011-09,RENT3,BRL,4.97216,yahoo:RENT3.SA
 2011-10,RENT3,BRL,5.26561,yahoo:RENT3.SA
 2011-11,RENT3,BRL,5.48584,yahoo:RENT3.SA
@@ -4366,6 +4405,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,RENT3,BRL,34.561,yahoo:RENT3.SA
 2026-09,RENT3,BRL,40.5,yahoo:RENT3.SA
 2026-10,RENT3,BRL,27.85,yahoo:RENT3.SA
+2026-11,RENT3,BRL,34.87,yahoo:RENT3.SA (atualização automática; conferido)
 2011-01,LREN3,BRL,4.20858,yahoo:LREN3.SA
 2011-02,LREN3,BRL,4.43466,yahoo:LREN3.SA
 2011-03,LREN3,BRL,4.61202,yahoo:LREN3.SA
@@ -4556,6 +4596,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,LREN3,BRL,10.6721,yahoo:LREN3.SA
 2026-09,LREN3,BRL,11.6,yahoo:LREN3.SA
 2026-10,LREN3,BRL,8.98,yahoo:LREN3.SA
+2026-11,LREN3,BRL,10.28,yahoo:LREN3.SA (atualização automática; conferido)
 2024-03,MGLU3,BRL,16.4872,yahoo:MGLU3.SA
 2024-04,MGLU3,BRL,12.457,yahoo:MGLU3.SA
 2024-05,MGLU3,BRL,11.3487,yahoo:MGLU3.SA
@@ -4588,6 +4629,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MGLU3,BRL,4.81,yahoo:MGLU3.SA
 2026-09,MGLU3,BRL,7.46,yahoo:MGLU3.SA
 2026-10,MGLU3,BRL,5.35,yahoo:MGLU3.SA
+2026-11,MGLU3,BRL,12.16,yahoo:MGLU3.SA (atualização automática; conferido)
 2015-03,POMO4,BRL,0.95645,yahoo:POMO4.SA
 2015-04,POMO4,BRL,1.15275,yahoo:POMO4.SA
 2015-05,POMO4,BRL,1.16946,yahoo:POMO4.SA
@@ -4728,6 +4770,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,POMO4,BRL,4.4,yahoo:POMO4.SA
 2026-09,POMO4,BRL,4.18,yahoo:POMO4.SA
 2026-10,POMO4,BRL,3.7,yahoo:POMO4.SA
+2026-11,POMO4,BRL,3.74,yahoo:POMO4.SA (atualização automática; conferido)
 2025-10,MBRF3,BRL,17.87,yahoo:MBRF3.SA
 2025-11,MBRF3,BRL,19.33,yahoo:MBRF3.SA
 2025-12,MBRF3,BRL,19.98,yahoo:MBRF3.SA
@@ -4741,6 +4784,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MBRF3,BRL,18.26,yahoo:MBRF3.SA
 2026-09,MBRF3,BRL,16.78,yahoo:MBRF3.SA
 2026-10,MBRF3,BRL,15.61,yahoo:MBRF3.SA
+2026-11,MBRF3,BRL,19.05,yahoo:MBRF3.SA (atualização automática; conferido)
 2007-08,BEEF3,BRL,13.7069,yahoo:BEEF3.SA
 2007-09,BEEF3,BRL,12.8985,yahoo:BEEF3.SA
 2007-10,BEEF3,BRL,12.8634,yahoo:BEEF3.SA
@@ -4972,6 +5016,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BEEF3,BRL,3.82,yahoo:BEEF3.SA
 2026-09,BEEF3,BRL,3.94,yahoo:BEEF3.SA
 2026-10,BEEF3,BRL,2.55,yahoo:BEEF3.SA
+2026-11,BEEF3,BRL,4.03,yahoo:BEEF3.SA (atualização automática; conferido)
 2025-06,MOTV3,BRL,12.8417,yahoo:MOTV3.SA
 2025-07,MOTV3,BRL,11.4635,yahoo:MOTV3.SA
 2025-08,MOTV3,BRL,13.6009,yahoo:MOTV3.SA
@@ -4989,6 +5034,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MOTV3,BRL,14.7936,yahoo:MOTV3.SA
 2026-09,MOTV3,BRL,16.75,yahoo:MOTV3.SA
 2026-10,MOTV3,BRL,14,yahoo:MOTV3.SA
+2026-11,MOTV3,BRL,17.74,yahoo:MOTV3.SA (atualização automática; conferido)
 2019-01,MRVE3,BRL,12.7598,yahoo:MRVE3.SA
 2019-02,MRVE3,BRL,11.5604,yahoo:MRVE3.SA
 2019-03,MRVE3,BRL,11.9007,yahoo:MRVE3.SA
@@ -5083,6 +5129,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MRVE3,BRL,5.51,yahoo:MRVE3.SA
 2026-09,MRVE3,BRL,5.47,yahoo:MRVE3.SA
 2026-10,MRVE3,BRL,4.05,yahoo:MRVE3.SA
+2026-11,MRVE3,BRL,5.82,yahoo:MRVE3.SA (atualização automática; conferido)
 2015-10,MULT3,BRL,10.2717,yahoo:MULT3.SA
 2015-11,MULT3,BRL,10.4011,yahoo:MULT3.SA
 2015-12,MULT3,BRL,9.44741,yahoo:MULT3.SA
@@ -5216,6 +5263,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MULT3,BRL,27.6699,yahoo:MULT3.SA
 2026-09,MULT3,BRL,31.4359,yahoo:MULT3.SA
 2026-10,MULT3,BRL,25.19,yahoo:MULT3.SA
+2026-11,MULT3,BRL,30.87,yahoo:MULT3.SA (atualização automática; conferido)
 2025-07,NATU3,BRL,9.03,yahoo:NATU3.SA
 2025-08,NATU3,BRL,9.01,yahoo:NATU3.SA
 2025-09,NATU3,BRL,9.35,yahoo:NATU3.SA
@@ -5232,6 +5280,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,NATU3,BRL,8.74,yahoo:NATU3.SA
 2026-09,NATU3,BRL,6.75,yahoo:NATU3.SA
 2026-10,NATU3,BRL,4.86,yahoo:NATU3.SA
+2026-11,NATU3,BRL,4.72,yahoo:NATU3.SA (atualização automática; conferido)
 2004-09,PETR3,BRL,2.55555,yahoo:PETR3.SA
 2004-10,PETR3,BRL,2.59818,yahoo:PETR3.SA; retorno oficial B3 (provento ausente ou duplicado no Yahoo)
 2004-11,PETR3,BRL,2.58931,yahoo:PETR3.SA
@@ -5498,6 +5547,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,PETR3,BRL,50.29,yahoo:PETR3.SA
 2026-09,PETR3,BRL,53.87,yahoo:PETR3.SA
 2026-10,PETR3,BRL,60.01,yahoo:PETR3.SA
+2026-11,PETR3,BRL,46.98,yahoo:PETR3.SA (atualização automática; conferido)
 2009-01,PETR4,BRL,4.65992,yahoo:PETR4.SA
 2009-02,PETR4,BRL,4.91497,yahoo:PETR4.SA
 2009-03,PETR4,BRL,5.31525,yahoo:PETR4.SA
@@ -5712,6 +5762,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,PETR4,BRL,45.02,yahoo:PETR4.SA
 2026-09,PETR4,BRL,49.12,yahoo:PETR4.SA
 2026-10,PETR4,BRL,52.71,yahoo:PETR4.SA
+2026-11,PETR4,BRL,41.83,yahoo:PETR4.SA (atualização automática; conferido)
 2015-07,PRIO3,BRL,0.34245,yahoo:PRIO3.SA
 2015-08,PRIO3,BRL,0.277554,yahoo:PRIO3.SA
 2015-09,PRIO3,BRL,0.174719,yahoo:PRIO3.SA
@@ -5848,6 +5899,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,PRIO3,BRL,62.68,yahoo:PRIO3.SA
 2026-09,PRIO3,BRL,60.9,yahoo:PRIO3.SA
 2026-10,PRIO3,BRL,71.49,yahoo:PRIO3.SA
+2026-11,PRIO3,BRL,63.05,yahoo:PRIO3.SA (atualização automática; conferido)
 2012-01,RADL3,BRL,2.29871,yahoo:RADL3.SA
 2012-02,RADL3,BRL,2.65064,yahoo:RADL3.SA
 2012-03,RADL3,BRL,2.84353,yahoo:RADL3.SA
@@ -6026,6 +6078,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,RADL3,BRL,19.5151,yahoo:RADL3.SA
 2026-09,RADL3,BRL,18.2904,yahoo:RADL3.SA
 2026-10,RADL3,BRL,15.22,yahoo:RADL3.SA
+2026-11,RADL3,BRL,17.57,yahoo:RADL3.SA (atualização automática; conferido)
 2021-01,RDOR3,BRL,54.3888,yahoo:RDOR3.SA
 2021-02,RDOR3,BRL,57.2035,yahoo:RDOR3.SA
 2021-03,RDOR3,BRL,53.7348,yahoo:RDOR3.SA
@@ -6096,6 +6149,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,RDOR3,BRL,35.008,yahoo:RDOR3.SA
 2026-09,RDOR3,BRL,38.29,yahoo:RDOR3.SA
 2026-10,RDOR3,BRL,31.68,yahoo:RDOR3.SA
+2026-11,RDOR3,BRL,39.93,yahoo:RDOR3.SA (atualização automática; conferido)
 2017-04,RAIL3,BRL,8.23326,yahoo:RAIL3.SA
 2017-05,RAIL3,BRL,7.99748,yahoo:RAIL3.SA
 2017-06,RAIL3,BRL,8.15781,yahoo:RAIL3.SA
@@ -6211,6 +6265,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,RAIL3,BRL,15.08,yahoo:RAIL3.SA
 2026-09,RAIL3,BRL,16.29,yahoo:RAIL3.SA
 2026-10,RAIL3,BRL,13.78,yahoo:RAIL3.SA
+2026-11,RAIL3,BRL,17.97,yahoo:RAIL3.SA (atualização automática; conferido)
 2012-03,SBSP3,BRL,3.25463,yahoo:SBSP3.SA
 2012-04,SBSP3,BRL,3.49665,yahoo:SBSP3.SA
 2012-05,SBSP3,BRL,3.3177,yahoo:SBSP3.SA
@@ -6387,6 +6442,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SBSP3,BRL,25.28,yahoo:SBSP3.SA
 2026-09,SBSP3,BRL,27.43,yahoo:SBSP3.SA
 2026-10,SBSP3,BRL,24.7,yahoo:SBSP3.SA
+2026-11,SBSP3,BRL,31.0295,yahoo:SBSP3.SA (atualização automática; conferido)
 2021-11,SANB11,BRL,23.7709,yahoo:SANB11.SA
 2021-12,SANB11,BRL,21.7503,yahoo:SANB11.SA
 2022-01,SANB11,BRL,23.9377,yahoo:SANB11.SA
@@ -6447,6 +6503,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SANB11,BRL,29.1398,yahoo:SANB11.SA
 2026-09,SANB11,BRL,28.3413,yahoo:SANB11.SA
 2026-10,SANB11,BRL,23.94,yahoo:SANB11.SA
+2026-11,SANB11,BRL,27.5,yahoo:SANB11.SA (atualização automática; conferido)
 2011-12,CSNA3,BRL,6.31435,yahoo:CSNA3.SA
 2012-01,CSNA3,BRL,7.69272,yahoo:CSNA3.SA
 2012-02,CSNA3,BRL,7.3808,yahoo:CSNA3.SA
@@ -6626,6 +6683,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CSNA3,BRL,5.32,yahoo:CSNA3.SA
 2026-09,CSNA3,BRL,5.77,yahoo:CSNA3.SA
 2026-10,CSNA3,BRL,3.88,yahoo:CSNA3.SA
+2026-11,CSNA3,BRL,4.01,yahoo:CSNA3.SA (atualização automática; conferido)
 2021-08,SMFT3,BRL,24.3928,yahoo:SMFT3.SA
 2021-09,SMFT3,BRL,23.128,yahoo:SMFT3.SA
 2021-10,SMFT3,BRL,18.2223,yahoo:SMFT3.SA
@@ -6796,6 +6854,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SUZB3,BRL,45.3,yahoo:SUZB3.SA
 2026-09,SUZB3,BRL,44.2,yahoo:SUZB3.SA
 2026-10,SUZB3,BRL,50.14,yahoo:SUZB3.SA
+2026-11,SUZB3,BRL,53.06,yahoo:SUZB3.SA (atualização automática; conferido)
 2011-11,VIVT3,BRL,7.91017,yahoo:VIVT3.SA
 2011-12,VIVT3,BRL,8.49499,yahoo:VIVT3.SA
 2012-01,VIVT3,BRL,7.8346,yahoo:VIVT3.SA
@@ -6976,6 +7035,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VIVT3,BRL,29.5586,yahoo:VIVT3.SA
 2026-09,VIVT3,BRL,29.6732,yahoo:VIVT3.SA
 2026-10,VIVT3,BRL,30.7,yahoo:VIVT3.SA
+2026-11,VIVT3,BRL,35.39,yahoo:VIVT3.SA (atualização automática; conferido)
 2023-08,TEND3,BRL,11.7822,yahoo:TEND3.SA
 2023-09,TEND3,BRL,12.0859,yahoo:TEND3.SA
 2023-10,TEND3,BRL,10.4383,yahoo:TEND3.SA
@@ -7015,6 +7075,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TEND3,BRL,33.1,yahoo:TEND3.SA
 2026-09,TEND3,BRL,27.01,yahoo:TEND3.SA
 2026-10,TEND3,BRL,20.01,yahoo:TEND3.SA
+2026-11,TEND3,BRL,18.21,yahoo:TEND3.SA (atualização automática; conferido)
 2023-05,TIMS3,BRL,10.8411,yahoo:TIMS3.SA
 2023-06,TIMS3,BRL,11.4468,yahoo:TIMS3.SA
 2023-07,TIMS3,BRL,11.2275,yahoo:TIMS3.SA
@@ -7057,6 +7118,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TIMS3,BRL,18.4015,yahoo:TIMS3.SA
 2026-09,TIMS3,BRL,18.33,yahoo:TIMS3.SA
 2026-10,TIMS3,BRL,19.17,yahoo:TIMS3.SA
+2026-11,TIMS3,BRL,22.61,yahoo:TIMS3.SA (atualização automática; conferido)
 2011-09,TOTS3,BRL,8.18723,yahoo:TOTS3.SA
 2011-10,TOTS3,BRL,7.18941,yahoo:TOTS3.SA
 2011-11,TOTS3,BRL,8.34073,yahoo:TOTS3.SA
@@ -7239,6 +7301,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TOTS3,BRL,35.3004,yahoo:TOTS3.SA
 2026-09,TOTS3,BRL,33.43,yahoo:TOTS3.SA
 2026-10,TOTS3,BRL,32,yahoo:TOTS3.SA
+2026-11,TOTS3,BRL,37.55,yahoo:TOTS3.SA (atualização automática; conferido)
 2021-07,UGPA3,BRL,14.1506,yahoo:UGPA3.SA
 2021-08,UGPA3,BRL,11.7098,yahoo:UGPA3.SA
 2021-09,UGPA3,BRL,11.9531,yahoo:UGPA3.SA
@@ -7303,6 +7366,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,UGPA3,BRL,34.82,yahoo:UGPA3.SA
 2026-09,UGPA3,BRL,37.65,yahoo:UGPA3.SA
 2026-10,UGPA3,BRL,31.76,yahoo:UGPA3.SA
+2026-11,UGPA3,BRL,33.749,yahoo:UGPA3.SA (atualização automática; conferido)
 2011-02,USIM5,BRL,14.6072,yahoo:USIM5.SA
 2011-03,USIM5,BRL,15.8484,yahoo:USIM5.SA
 2011-04,USIM5,BRL,12.5037,yahoo:USIM5.SA
@@ -7492,6 +7556,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,USIM5,BRL,7.47,yahoo:USIM5.SA
 2026-09,USIM5,BRL,7.01,yahoo:USIM5.SA
 2026-10,USIM5,BRL,5,yahoo:USIM5.SA
+2026-11,USIM5,BRL,5.21,yahoo:USIM5.SA (atualização automática; conferido)
 2004-09,VALE3,BRL,4.86095,yahoo:VALE3.SA
 2004-10,VALE3,BRL,4.71892,yahoo:VALE3.SA; retorno oficial B3 (provento ausente ou duplicado no Yahoo)
 2004-11,VALE3,BRL,5.15214,yahoo:VALE3.SA
@@ -7758,6 +7823,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VALE3,BRL,77.85,yahoo:VALE3.SA
 2026-09,VALE3,BRL,69.91,yahoo:VALE3.SA
 2026-10,VALE3,BRL,62.02,yahoo:VALE3.SA
+2026-11,VALE3,BRL,57.6,yahoo:VALE3.SA (atualização automática; conferido)
 2021-03,VAMO3,BRL,7.3482,yahoo:VAMO3.SA
 2021-04,VAMO3,BRL,8.73386,yahoo:VAMO3.SA
 2021-05,VAMO3,BRL,11.1273,yahoo:VAMO3.SA
@@ -7826,6 +7892,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VAMO3,BRL,2.99,yahoo:VAMO3.SA
 2026-09,VAMO3,BRL,4.3,yahoo:VAMO3.SA
 2026-10,VAMO3,BRL,2.38,yahoo:VAMO3.SA
+2026-11,VAMO3,BRL,3.42,yahoo:VAMO3.SA (atualização automática; conferido)
 2021-11,VBBR3,BRL,15.3299,yahoo:VBBR3.SA
 2021-12,VBBR3,BRL,15.1648,yahoo:VBBR3.SA
 2022-01,VBBR3,BRL,16.2277,yahoo:VBBR3.SA
@@ -7886,6 +7953,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VBBR3,BRL,34.0574,yahoo:VBBR3.SA
 2026-09,VBBR3,BRL,37.16,yahoo:VBBR3.SA
 2026-10,VBBR3,BRL,29.6,yahoo:VBBR3.SA
+2026-11,VBBR3,BRL,34.31,yahoo:VBBR3.SA (atualização automática; conferido)
 2019-11,VIVA3,BRL,21.2269,yahoo:VIVA3.SA
 2019-12,VIVA3,BRL,26.1463,yahoo:VIVA3.SA
 2020-01,VIVA3,BRL,28.2563,yahoo:VIVA3.SA
@@ -7970,6 +8038,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VIVA3,BRL,22.28,yahoo:VIVA3.SA
 2026-09,VIVA3,BRL,23.6,yahoo:VIVA3.SA
 2026-10,VIVA3,BRL,17.3,yahoo:VIVA3.SA
+2026-11,VIVA3,BRL,17.79,yahoo:VIVA3.SA (atualização automática; conferido)
 2019-08,YDUQ3,BRL,26.8526,yahoo:YDUQ3.SA
 2019-09,YDUQ3,BRL,30.796,yahoo:YDUQ3.SA
 2019-10,YDUQ3,BRL,33.5017,yahoo:YDUQ3.SA
@@ -8057,6 +8126,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,YDUQ3,BRL,8.73,yahoo:YDUQ3.SA
 2026-09,YDUQ3,BRL,11.14,yahoo:YDUQ3.SA
 2026-10,YDUQ3,BRL,8.91,yahoo:YDUQ3.SA
+2026-11,YDUQ3,BRL,11.41,yahoo:YDUQ3.SA (atualização automática; conferido)
 2009-01,BOVA11,BRL,39.6,yahoo:BOVA11.SA
 2009-02,BOVA11,BRL,38.75,yahoo:BOVA11.SA
 2009-03,BOVA11,BRL,40.57,yahoo:BOVA11.SA
@@ -8271,6 +8341,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BOVA11,BRL,174.78,yahoo:BOVA11.SA
 2026-09,BOVA11,BRL,184.08,yahoo:BOVA11.SA
 2026-10,BOVA11,BRL,165.4,yahoo:BOVA11.SA
+2026-11,BOVA11,BRL,175.97,yahoo:BOVA11.SA (atualização automática; conferido)
 2012-07,SMAL11,BRL,64.76,yahoo:SMAL11.SA
 2012-08,SMAL11,BRL,69.83,yahoo:SMAL11.SA
 2012-09,SMAL11,BRL,71.84,yahoo:SMAL11.SA
@@ -8443,6 +8514,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SMAL11,BRL,106.13,yahoo:SMAL11.SA
 2026-09,SMAL11,BRL,111.93,yahoo:SMAL11.SA
 2026-10,SMAL11,BRL,92.15,yahoo:SMAL11.SA
+2026-11,SMAL11,BRL,111.14,yahoo:SMAL11.SA (atualização automática; conferido)
 2014-05,IVVB11,BRL,43.77,yahoo:IVVB11.SA
 2014-06,IVVB11,BRL,43.7,yahoo:IVVB11.SA
 2014-07,IVVB11,BRL,44.44,yahoo:IVVB11.SA
@@ -8593,6 +8665,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,IVVB11,BRL,449.35,yahoo:IVVB11.SA
 2026-09,IVVB11,BRL,447.37,yahoo:IVVB11.SA
 2026-10,IVVB11,BRL,466.5,yahoo:IVVB11.SA
+2026-11,IVVB11,BRL,460.85,yahoo:IVVB11.SA (atualização automática; conferido)
 2021-05,HASH11,BRL,36.2,yahoo:HASH11.SA
 2021-06,HASH11,BRL,31.49,yahoo:HASH11.SA
 2021-07,HASH11,BRL,36.02,yahoo:HASH11.SA
@@ -8659,6 +8732,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,HASH11,BRL,53.32,yahoo:HASH11.SA
 2026-09,HASH11,BRL,56.93,yahoo:HASH11.SA
 2026-10,HASH11,BRL,53.81,yahoo:HASH11.SA
+2026-11,HASH11,BRL,41.62,yahoo:HASH11.SA (atualização automática; conferido)
 2021-01,GOLD11,BRL,10.88,yahoo:GOLD11.SA
 2021-02,GOLD11,BRL,10.37,yahoo:GOLD11.SA
 2021-03,GOLD11,BRL,10.44,yahoo:GOLD11.SA
@@ -8729,6 +8803,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,GOLD11,BRL,23.98,yahoo:GOLD11.SA
 2026-09,GOLD11,BRL,22.28,yahoo:GOLD11.SA
 2026-10,GOLD11,BRL,21.89,yahoo:GOLD11.SA
+2026-11,GOLD11,BRL,20.9,yahoo:GOLD11.SA (atualização automática; conferido)
 2021-06,NASD11,BRL,10.1,yahoo:NASD11.SA
 2021-07,NASD11,BRL,10.9,yahoo:NASD11.SA
 2021-08,NASD11,BRL,11.23,yahoo:NASD11.SA
@@ -8794,6 +8869,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,NASD11,BRL,21.22,yahoo:NASD11.SA
 2026-09,NASD11,BRL,21.88,yahoo:NASD11.SA
 2026-10,NASD11,BRL,21.48,yahoo:NASD11.SA
+2026-11,NASD11,BRL,21,yahoo:NASD11.SA (atualização automática; conferido)
 2021-03,ACWI11,BRL,10.88,yahoo:ACWI11.SA
 2021-04,ACWI11,BRL,10.74,yahoo:ACWI11.SA
 2021-05,ACWI11,BRL,10.81,yahoo:ACWI11.SA
@@ -8862,6 +8938,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ACWI11,BRL,17.51,yahoo:ACWI11.SA
 2026-09,ACWI11,BRL,17.32,yahoo:ACWI11.SA
 2026-10,ACWI11,BRL,17.86,yahoo:ACWI11.SA
+2026-11,ACWI11,BRL,17.77,yahoo:ACWI11.SA (atualização automática; conferido)
 2015-03,SPXI11,BRL,8.33385,yahoo:SPXI11.SA
 2015-04,SPXI11,BRL,7.87125,yahoo:SPXI11.SA
 2015-05,SPXI11,BRL,8.44875,yahoo:SPXI11.SA
@@ -9002,6 +9079,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SPXI11,BRL,54.79,yahoo:SPXI11.SA
 2026-09,SPXI11,BRL,54.17,yahoo:SPXI11.SA
 2026-10,SPXI11,BRL,56.69,yahoo:SPXI11.SA
+2026-11,SPXI11,BRL,56.1,yahoo:SPXI11.SA (atualização automática; conferido)
 2010-09,VOO,USD,78.827,yahoo:VOO
 2010-10,VOO,USD,81.8031,yahoo:VOO
 2010-11,VOO,USD,81.7124,yahoo:VOO
@@ -9196,6 +9274,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VOO,USD,703.082,yahoo:VOO
 2026-09,VOO,USD,700.86,yahoo:VOO
 2026-10,VOO,USD,694.81,yahoo:VOO
+2026-11,VOO,USD,672.84,yahoo:VOO (atualização automática; conferido)
 2004-08,VTI,USD,35.7089,yahoo:VTI
 2004-09,VTI,USD,36.3094,yahoo:VTI
 2004-10,VTI,USD,36.963,yahoo:VTI
@@ -9463,6 +9542,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VTI,USD,377.198,yahoo:VTI
 2026-09,VTI,USD,374.24,yahoo:VTI
 2026-10,VTI,USD,371.57,yahoo:VTI
+2026-11,VTI,USD,361.08,yahoo:VTI (atualização automática; conferido)
 2004-08,IWM,USD,40.4176,yahoo:IWM
 2004-09,IWM,USD,42.5733,yahoo:IWM
 2004-10,IWM,USD,43.4483,yahoo:IWM
@@ -9730,6 +9810,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,IWM,USD,293.164,yahoo:IWM
 2026-09,IWM,USD,277.89,yahoo:IWM
 2026-10,IWM,USD,279.33,yahoo:IWM
+2026-11,IWM,USD,273.6,yahoo:IWM (atualização automática; conferido)
 2004-08,DIA,USD,62.6539,yahoo:DIA
 2004-09,DIA,USD,62.0932,yahoo:DIA
 2004-10,DIA,USD,61.845,yahoo:DIA
@@ -9997,6 +10078,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,DIA,USD,530.232,yahoo:DIA
 2026-09,DIA,USD,508.439,yahoo:DIA
 2026-10,DIA,USD,517.13,yahoo:DIA
+2026-11,DIA,USD,507.995,yahoo:DIA (atualização automática; conferido)
 2007-07,VEA,USD,26.884,yahoo:VEA
 2007-08,VEA,USD,26.8616,yahoo:VEA
 2007-09,VEA,USD,28.1413,yahoo:VEA
@@ -10229,6 +10311,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VEA,USD,72.7401,yahoo:VEA
 2026-09,VEA,USD,70.61,yahoo:VEA
 2026-10,VEA,USD,69.44,yahoo:VEA
+2026-11,VEA,USD,67.03,yahoo:VEA (atualização automática; conferido)
 2005-03,VWO,USD,13.4416,yahoo:VWO
 2005-04,VWO,USD,13.1284,yahoo:VWO
 2005-05,VWO,USD,13.51,yahoo:VWO
@@ -10489,6 +10572,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VWO,USD,60.4048,yahoo:VWO
 2026-09,VWO,USD,59.31,yahoo:VWO
 2026-10,VWO,USD,55.51,yahoo:VWO
+2026-11,VWO,USD,55.04,yahoo:VWO (atualização automática; conferido)
 2004-08,EFA,USD,24.4404,yahoo:EFA
 2004-09,EFA,USD,24.9468,yahoo:EFA
 2004-10,EFA,USD,25.8201,yahoo:EFA
@@ -10756,6 +10840,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,EFA,USD,107.45,yahoo:EFA
 2026-09,EFA,USD,103.89,yahoo:EFA
 2026-10,EFA,USD,103.37,yahoo:EFA
+2026-11,EFA,USD,100.43,yahoo:EFA (atualização automática; conferido)
 2004-08,EEM,USD,11.5538,yahoo:EEM
 2004-09,EEM,USD,12.3599,yahoo:EEM
 2004-10,EEM,USD,12.7117,yahoo:EEM
@@ -11023,6 +11108,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,EEM,USD,67.02,yahoo:EEM
 2026-09,EEM,USD,66.79,yahoo:EEM
 2026-10,EEM,USD,61.04,yahoo:EEM
+2026-11,EEM,USD,59.76,yahoo:EEM (atualização automática; conferido)
 2011-01,VXUS,USD,31.4417,yahoo:VXUS
 2011-02,VXUS,USD,32.1729,yahoo:VXUS
 2011-03,VXUS,USD,32.091,yahoo:VXUS
@@ -11213,6 +11299,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VXUS,USD,87.1625,yahoo:VXUS
 2026-09,VXUS,USD,84.96,yahoo:VXUS
 2026-10,VXUS,USD,82.37,yahoo:VXUS
+2026-11,VXUS,USD,80.08,yahoo:VXUS (atualização automática; conferido)
 2008-03,ACWI,USD,34.887,yahoo:ACWI
 2008-04,ACWI,USD,37.6669,yahoo:ACWI
 2008-05,ACWI,USD,37.9923,yahoo:ACWI
@@ -11437,6 +11524,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ACWI,USD,160.68,yahoo:ACWI
 2026-09,ACWI,USD,158.77,yahoo:ACWI
 2026-10,ACWI,USD,156.04,yahoo:ACWI
+2026-11,ACWI,USD,151.55,yahoo:ACWI (atualização automática; conferido)
 2008-06,VT,USD,33.7602,yahoo:VT
 2008-07,VT,USD,32.8539,yahoo:VT
 2008-08,VT,USD,32.2473,yahoo:VT
@@ -11658,6 +11746,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VT,USD,160.139,yahoo:VT
 2026-09,VT,USD,157.85,yahoo:VT
 2026-10,VT,USD,155.33,yahoo:VT
+2026-11,VT,USD,150.92,yahoo:VT (atualização automática; conferido)
 2011-10,SCHD,USD,5.28702,yahoo:SCHD
 2011-11,SCHD,USD,5.3741,yahoo:SCHD
 2011-12,SCHD,USD,5.4541,yahoo:SCHD
@@ -11839,6 +11928,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SCHD,USD,34.6139,yahoo:SCHD
 2026-09,SCHD,USD,32.53,yahoo:SCHD
 2026-10,SCHD,USD,35.78,yahoo:SCHD
+2026-11,SCHD,USD,35.44,yahoo:SCHD (atualização automática; conferido)
 2006-05,VIG,USD,32.8924,yahoo:VIG
 2006-06,VIG,USD,32.832,yahoo:VIG
 2006-07,VIG,USD,32.9054,yahoo:VIG
@@ -12085,6 +12175,165 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VIG,USD,241.122,yahoo:VIG
 2026-09,VIG,USD,233.31,yahoo:VIG
 2026-10,VIG,USD,247.76,yahoo:VIG
+2026-11,VIG,USD,245.2,yahoo:VIG (atualização automática; conferido)
+2013-10,NOBL,USD,16.3169,yahoo:NOBL (conferido: Nasdaq)
+2013-11,NOBL,USD,16.5885,yahoo:NOBL (conferido: Nasdaq)
+2013-12,NOBL,USD,16.9311,yahoo:NOBL (conferido: Nasdaq)
+2014-01,NOBL,USD,16.1559,yahoo:NOBL (conferido: Nasdaq)
+2014-02,NOBL,USD,16.9157,yahoo:NOBL (conferido: Nasdaq)
+2014-03,NOBL,USD,17.093,yahoo:NOBL (conferido: Nasdaq)
+2014-04,NOBL,USD,17.2856,yahoo:NOBL (conferido: Nasdaq)
+2014-05,NOBL,USD,17.5746,yahoo:NOBL (conferido: Nasdaq)
+2014-06,NOBL,USD,17.8276,yahoo:NOBL (conferido: Nasdaq)
+2014-07,NOBL,USD,17.3404,yahoo:NOBL (conferido: Nasdaq)
+2014-08,NOBL,USD,18.021,yahoo:NOBL (conferido: Nasdaq)
+2014-09,NOBL,USD,18.011,yahoo:NOBL (conferido: Nasdaq)
+2014-10,NOBL,USD,18.7842,yahoo:NOBL (conferido: Nasdaq)
+2014-11,NOBL,USD,19.5379,yahoo:NOBL (conferido: Nasdaq)
+2014-12,NOBL,USD,19.5642,yahoo:NOBL (conferido: Nasdaq)
+2015-01,NOBL,USD,19.0256,yahoo:NOBL (conferido: Nasdaq)
+2015-02,NOBL,USD,19.9155,yahoo:NOBL (conferido: Nasdaq)
+2015-03,NOBL,USD,19.688,yahoo:NOBL (conferido: Nasdaq)
+2015-04,NOBL,USD,19.4842,yahoo:NOBL (conferido: Nasdaq)
+2015-05,NOBL,USD,19.7351,yahoo:NOBL (conferido: Nasdaq)
+2015-06,NOBL,USD,19.3788,yahoo:NOBL (conferido: Nasdaq)
+2015-07,NOBL,USD,19.8554,yahoo:NOBL (conferido: Nasdaq)
+2015-08,NOBL,USD,18.8668,yahoo:NOBL (conferido: Nasdaq)
+2015-09,NOBL,USD,18.4124,yahoo:NOBL (conferido: Nasdaq)
+2015-10,NOBL,USD,19.7626,yahoo:NOBL (conferido: Nasdaq)
+2015-11,NOBL,USD,19.8102,yahoo:NOBL (conferido: Nasdaq)
+2015-12,NOBL,USD,19.6499,yahoo:NOBL (conferido: Nasdaq)
+2016-01,NOBL,USD,19.2158,yahoo:NOBL (conferido: Nasdaq)
+2016-02,NOBL,USD,19.5783,yahoo:NOBL (conferido: Nasdaq)
+2016-03,NOBL,USD,20.9236,yahoo:NOBL (conferido: Nasdaq)
+2016-04,NOBL,USD,21.0916,yahoo:NOBL (conferido: Nasdaq)
+2016-05,NOBL,USD,21.2516,yahoo:NOBL (conferido: Nasdaq)
+2016-06,NOBL,USD,21.8597,yahoo:NOBL (conferido: Nasdaq)
+2016-07,NOBL,USD,22.3579,yahoo:NOBL (conferido: Nasdaq)
+2016-08,NOBL,USD,22.2374,yahoo:NOBL (conferido: Nasdaq)
+2016-09,NOBL,USD,21.9389,yahoo:NOBL (conferido: Nasdaq)
+2016-10,NOBL,USD,20.9294,yahoo:NOBL (conferido: Nasdaq)
+2016-11,NOBL,USD,21.6522,yahoo:NOBL (conferido: Nasdaq)
+2016-12,NOBL,USD,21.9385,yahoo:NOBL (conferido: Nasdaq)
+2017-01,NOBL,USD,22.0891,yahoo:NOBL (conferido: Nasdaq)
+2017-02,NOBL,USD,22.8989,yahoo:NOBL (conferido: Nasdaq)
+2017-03,NOBL,USD,22.9536,yahoo:NOBL (conferido: Nasdaq)
+2017-04,NOBL,USD,23.2925,yahoo:NOBL (conferido: Nasdaq)
+2017-05,NOBL,USD,23.4681,yahoo:NOBL (conferido: Nasdaq)
+2017-06,NOBL,USD,23.6776,yahoo:NOBL (conferido: Nasdaq)
+2017-07,NOBL,USD,23.9358,yahoo:NOBL (conferido: Nasdaq)
+2017-08,NOBL,USD,23.7842,yahoo:NOBL (conferido: Nasdaq)
+2017-09,NOBL,USD,24.5034,yahoo:NOBL (conferido: Nasdaq)
+2017-10,NOBL,USD,24.8537,yahoo:NOBL (conferido: Nasdaq)
+2017-11,NOBL,USD,25.9995,yahoo:NOBL (conferido: Nasdaq)
+2017-12,NOBL,USD,26.549,yahoo:NOBL (conferido: Nasdaq)
+2018-01,NOBL,USD,27.5025,yahoo:NOBL (conferido: Nasdaq)
+2018-02,NOBL,USD,26.151,yahoo:NOBL (conferido: Nasdaq)
+2018-03,NOBL,USD,25.9054,yahoo:NOBL (conferido: Nasdaq)
+2018-04,NOBL,USD,25.6474,yahoo:NOBL (conferido: Nasdaq)
+2018-05,NOBL,USD,25.8929,yahoo:NOBL (conferido: Nasdaq)
+2018-06,NOBL,USD,26.1189,yahoo:NOBL (conferido: Nasdaq)
+2018-07,NOBL,USD,27.3926,yahoo:NOBL (conferido: Nasdaq)
+2018-08,NOBL,USD,27.887,yahoo:NOBL (conferido: Nasdaq)
+2018-09,NOBL,USD,28.1366,yahoo:NOBL (conferido: Nasdaq)
+2018-10,NOBL,USD,26.5994,yahoo:NOBL (conferido: Nasdaq)
+2018-11,NOBL,USD,27.8881,yahoo:NOBL (conferido: Nasdaq)
+2018-12,NOBL,USD,25.6832,yahoo:NOBL (conferido: Nasdaq)
+2019-01,NOBL,USD,27.0705,yahoo:NOBL (conferido: Nasdaq)
+2019-02,NOBL,USD,28.3347,yahoo:NOBL (conferido: Nasdaq)
+2019-03,NOBL,USD,28.8578,yahoo:NOBL (conferido: Nasdaq)
+2019-04,NOBL,USD,29.3432,yahoo:NOBL (conferido: Nasdaq)
+2019-05,NOBL,USD,27.7295,yahoo:NOBL (conferido: Nasdaq)
+2019-06,NOBL,USD,29.699,yahoo:NOBL (conferido: Nasdaq)
+2019-07,NOBL,USD,29.9602,yahoo:NOBL (conferido: Nasdaq)
+2019-08,NOBL,USD,29.7804,yahoo:NOBL (conferido: Nasdaq)
+2019-09,NOBL,USD,30.8027,yahoo:NOBL (conferido: Nasdaq)
+2019-10,NOBL,USD,31.177,yahoo:NOBL (conferido: Nasdaq)
+2019-11,NOBL,USD,32.1367,yahoo:NOBL (conferido: Nasdaq)
+2019-12,NOBL,USD,32.7178,yahoo:NOBL (conferido: Nasdaq)
+2020-01,NOBL,USD,31.8651,yahoo:NOBL (conferido: Nasdaq)
+2020-02,NOBL,USD,29.1166,yahoo:NOBL (conferido: Nasdaq)
+2020-03,NOBL,USD,25.1207,yahoo:NOBL (conferido: Nasdaq)
+2020-04,NOBL,USD,27.6994,yahoo:NOBL (conferido: Nasdaq)
+2020-05,NOBL,USD,29.1499,yahoo:NOBL (conferido: Nasdaq)
+2020-06,NOBL,USD,29.5161,yahoo:NOBL (conferido: Nasdaq)
+2020-07,NOBL,USD,31.0105,yahoo:NOBL (conferido: Nasdaq)
+2020-08,NOBL,USD,32.2727,yahoo:NOBL (conferido: Nasdaq)
+2020-09,NOBL,USD,31.8029,yahoo:NOBL (conferido: Nasdaq)
+2020-10,NOBL,USD,31.1902,yahoo:NOBL (conferido: Nasdaq)
+2020-11,NOBL,USD,34.9193,yahoo:NOBL (conferido: Nasdaq)
+2020-12,NOBL,USD,35.4502,yahoo:NOBL (conferido: Nasdaq)
+2021-01,NOBL,USD,34.7224,yahoo:NOBL (conferido: Nasdaq)
+2021-02,NOBL,USD,35.7254,yahoo:NOBL (conferido: Nasdaq)
+2021-03,NOBL,USD,38.4517,yahoo:NOBL (conferido: Nasdaq)
+2021-04,NOBL,USD,40.1323,yahoo:NOBL (conferido: Nasdaq)
+2021-05,NOBL,USD,41.1174,yahoo:NOBL (conferido: Nasdaq)
+2021-06,NOBL,USD,40.5959,yahoo:NOBL (conferido: Nasdaq)
+2021-07,NOBL,USD,41.4649,yahoo:NOBL (conferido: Nasdaq)
+2021-08,NOBL,USD,42.2398,yahoo:NOBL (conferido: Nasdaq)
+2021-09,NOBL,USD,39.8386,yahoo:NOBL (conferido: Nasdaq)
+2021-10,NOBL,USD,42.2101,yahoo:NOBL (conferido: Nasdaq)
+2021-11,NOBL,USD,41.4676,yahoo:NOBL (conferido: Nasdaq)
+2021-12,NOBL,USD,44.4749,yahoo:NOBL (conferido: Nasdaq)
+2022-01,NOBL,USD,42.6584,yahoo:NOBL (conferido: Nasdaq)
+2022-02,NOBL,USD,41.553,yahoo:NOBL (conferido: Nasdaq)
+2022-03,NOBL,USD,43.1545,yahoo:NOBL (conferido: Nasdaq)
+2022-04,NOBL,USD,41.6767,yahoo:NOBL (conferido: Nasdaq)
+2022-05,NOBL,USD,41.804,yahoo:NOBL (conferido: Nasdaq)
+2022-06,NOBL,USD,38.9922,yahoo:NOBL (conferido: Nasdaq)
+2022-07,NOBL,USD,41.5503,yahoo:NOBL (conferido: Nasdaq)
+2022-08,NOBL,USD,40.3946,yahoo:NOBL (conferido: Nasdaq)
+2022-09,NOBL,USD,36.6979,yahoo:NOBL (conferido: Nasdaq)
+2022-10,NOBL,USD,40.4797,yahoo:NOBL (conferido: Nasdaq)
+2022-11,NOBL,USD,43.3619,yahoo:NOBL (conferido: Nasdaq)
+2022-12,NOBL,USD,41.5745,yahoo:NOBL (conferido: Nasdaq)
+2023-01,NOBL,USD,42.9189,yahoo:NOBL (conferido: Nasdaq)
+2023-02,NOBL,USD,41.9071,yahoo:NOBL (conferido: Nasdaq)
+2023-03,NOBL,USD,42.3203,yahoo:NOBL (conferido: Nasdaq)
+2023-04,NOBL,USD,43.2154,yahoo:NOBL (conferido: Nasdaq)
+2023-05,NOBL,USD,40.6644,yahoo:NOBL (conferido: Nasdaq)
+2023-06,NOBL,USD,43.949,yahoo:NOBL (conferido: Nasdaq)
+2023-07,NOBL,USD,45.0865,yahoo:NOBL (conferido: Nasdaq)
+2023-08,NOBL,USD,44.033,yahoo:NOBL (conferido: Nasdaq)
+2023-09,NOBL,USD,41.5116,yahoo:NOBL (conferido: Nasdaq)
+2023-10,NOBL,USD,40.063,yahoo:NOBL (conferido: Nasdaq)
+2023-11,NOBL,USD,42.707,yahoo:NOBL (conferido: Nasdaq)
+2023-12,NOBL,USD,44.9385,yahoo:NOBL (conferido: Nasdaq)
+2024-01,NOBL,USD,44.726,yahoo:NOBL (conferido: Nasdaq)
+2024-02,NOBL,USD,45.9439,yahoo:NOBL (conferido: Nasdaq)
+2024-03,NOBL,USD,48.0563,yahoo:NOBL (conferido: Nasdaq)
+2024-04,NOBL,USD,45.8006,yahoo:NOBL (conferido: Nasdaq)
+2024-05,NOBL,USD,46.464,yahoo:NOBL (conferido: Nasdaq)
+2024-06,NOBL,USD,45.8136,yahoo:NOBL (conferido: Nasdaq)
+2024-07,NOBL,USD,48.1727,yahoo:NOBL (conferido: Nasdaq)
+2024-08,NOBL,USD,49.9503,yahoo:NOBL (conferido: Nasdaq)
+2024-09,NOBL,USD,51.1301,yahoo:NOBL (conferido: Nasdaq)
+2024-10,NOBL,USD,49.5449,yahoo:NOBL (conferido: Nasdaq)
+2024-11,NOBL,USD,51.9491,yahoo:NOBL (conferido: Nasdaq)
+2024-12,NOBL,USD,47.956,yahoo:NOBL (conferido: Nasdaq)
+2025-01,NOBL,USD,49.3048,yahoo:NOBL (conferido: Nasdaq)
+2025-02,NOBL,USD,50.1238,yahoo:NOBL (conferido: Nasdaq)
+2025-03,NOBL,USD,49.4506,yahoo:NOBL (conferido: Nasdaq)
+2025-04,NOBL,USD,47.5245,yahoo:NOBL (conferido: Nasdaq)
+2025-05,NOBL,USD,48.5747,yahoo:NOBL (conferido: Nasdaq)
+2025-06,NOBL,USD,49.002,yahoo:NOBL (conferido: Nasdaq)
+2025-07,NOBL,USD,49.5227,yahoo:NOBL (conferido: Nasdaq)
+2025-08,NOBL,USD,51.0117,yahoo:NOBL (conferido: Nasdaq)
+2025-09,NOBL,USD,50.4244,yahoo:NOBL (conferido: Nasdaq)
+2025-10,NOBL,USD,49.7053,yahoo:NOBL (conferido: Nasdaq)
+2025-11,NOBL,USD,51.4225,yahoo:NOBL (conferido: Nasdaq)
+2025-12,NOBL,USD,51.2355,yahoo:NOBL (conferido: Nasdaq)
+2026-01,NOBL,USD,54.1402,yahoo:NOBL (conferido: Nasdaq)
+2026-02,NOBL,USD,56.4147,yahoo:NOBL (conferido: Nasdaq)
+2026-03,NOBL,USD,52.4453,yahoo:NOBL (conferido: Nasdaq)
+2026-04,NOBL,USD,53.6277,yahoo:NOBL (conferido: Nasdaq)
+2026-05,NOBL,USD,53.0934,yahoo:NOBL (conferido: Nasdaq)
+2026-06,NOBL,USD,55.8751,yahoo:NOBL (conferido: Nasdaq)
+2026-07,NOBL,USD,56.7904,yahoo:NOBL (conferido: Nasdaq)
+2026-08,NOBL,USD,57.5764,yahoo:NOBL (conferido: Nasdaq)
+2026-09,NOBL,USD,54.1,yahoo:NOBL (conferido: Nasdaq)
+2026-10,NOBL,USD,59.13,yahoo:NOBL (conferido: Nasdaq)
+2026-11,NOBL,USD,60.55,yahoo:NOBL (atualização automática; conferido)
 2006-11,VYM,USD,27.6429,yahoo:VYM
 2006-12,VYM,USD,28.3005,yahoo:VYM
 2007-01,VYM,USD,28.4592,yahoo:VYM
@@ -12325,6 +12574,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VYM,USD,162.965,yahoo:VYM
 2026-09,VYM,USD,155.2,yahoo:VYM
 2026-10,VYM,USD,163.74,yahoo:VYM
+2026-11,VYM,USD,160.29,yahoo:VYM (atualização automática; conferido)
 2004-09,VNQ,USD,19.4833,yahoo:VNQ
 2004-10,VNQ,USD,20.5884,yahoo:VNQ
 2004-11,VNQ,USD,21.4026,yahoo:VNQ
@@ -12591,6 +12841,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VNQ,USD,95.6108,yahoo:VNQ
 2026-09,VNQ,USD,89.63,yahoo:VNQ
 2026-10,VNQ,USD,93.94,yahoo:VNQ
+2026-11,VNQ,USD,95.15,yahoo:VNQ (atualização automática; conferido)
 2004-08,XLK,USD,6.96417,yahoo:XLK
 2004-09,XLK,USD,7.16657,yahoo:XLK
 2004-10,XLK,USD,7.48142,yahoo:XLK
@@ -12858,6 +13109,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,XLK,USD,186.283,yahoo:XLK
 2026-09,XLK,USD,195.75,yahoo:XLK
 2026-10,XLK,USD,179.51,yahoo:XLK
+2026-11,XLK,USD,161.85,yahoo:XLK (atualização automática; conferido)
 2004-08,XLF,USD,15.0423,yahoo:XLF
 2004-09,XLF,USD,14.9039,yahoo:XLF
 2004-10,XLF,USD,14.9824,yahoo:XLF
@@ -13125,6 +13377,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,XLF,USD,57.5065,yahoo:XLF
 2026-09,XLF,USD,53.4,yahoo:XLF
 2026-10,XLF,USD,56.51,yahoo:XLF
+2026-11,XLF,USD,56.87,yahoo:XLF (atualização automática; conferido)
 2004-08,XLE,USD,8.56496,yahoo:XLE
 2004-09,XLE,USD,9.40116,yahoo:XLE
 2004-10,XLE,USD,9.45768,yahoo:XLE
@@ -13392,6 +13645,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,XLE,USD,63.5821,yahoo:XLE
 2026-09,XLE,USD,61.5,yahoo:XLE
 2026-10,XLE,USD,70.02,yahoo:XLE
+2026-11,XLE,USD,62.22,yahoo:XLE (atualização automática; conferido)
 2004-08,XLV,USD,20.2203,yahoo:XLV
 2004-09,XLV,USD,19.8667,yahoo:XLV
 2004-10,XLV,USD,19.4251,yahoo:XLV
@@ -13659,6 +13913,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,XLV,USD,169.89,yahoo:XLV
 2026-09,XLV,USD,168.42,yahoo:XLV
 2026-10,XLV,USD,184.87,yahoo:XLV
+2026-11,XLV,USD,183.3,yahoo:XLV (atualização automática; conferido)
 2004-08,SMH,USD,12.453,yahoo:SMH
 2004-09,SMH,USD,12.8394,yahoo:SMH
 2004-10,SMH,USD,13.7353,yahoo:SMH
@@ -13926,6 +14181,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SMH,USD,556.63,yahoo:SMH
 2026-09,SMH,USD,609,yahoo:SMH
 2026-10,SMH,USD,522.49,yahoo:SMH
+2026-11,SMH,USD,449.22,yahoo:SMH (atualização automática; conferido)
 2014-10,ARKK,USD,18.3915,yahoo:ARKK
 2014-11,ARKK,USD,18.581,yahoo:ARKK
 2014-12,ARKK,USD,18.193,yahoo:ARKK
@@ -14071,6 +14327,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ARKK,USD,85.57,yahoo:ARKK
 2026-09,ARKK,USD,89.1,yahoo:ARKK
 2026-10,ARKK,USD,80.75,yahoo:ARKK
+2026-11,ARKK,USD,71.47,yahoo:ARKK (atualização automática; conferido)
 2004-08,TLT,USD,42.3778,yahoo:TLT
 2004-09,TLT,USD,42.7802,yahoo:TLT
 2004-10,TLT,USD,43.5351,yahoo:TLT
@@ -14338,6 +14595,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TLT,USD,82.205,yahoo:TLT
 2026-09,TLT,USD,77.78,yahoo:TLT
 2026-10,TLT,USD,81.84,yahoo:TLT
+2026-11,TLT,USD,81.8531,yahoo:TLT (atualização automática; conferido)
 2004-08,IEF,USD,47.1225,yahoo:IEF
 2004-09,IEF,USD,47.2744,yahoo:IEF
 2004-10,IEF,USD,47.7421,yahoo:IEF
@@ -14605,6 +14863,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,IEF,USD,92.408,yahoo:IEF
 2026-09,IEF,USD,89.31,yahoo:IEF
 2026-10,IEF,USD,91.76,yahoo:IEF
+2026-11,IEF,USD,91.9416,yahoo:IEF (atualização automática; conferido)
 2004-08,SHY,USD,53.6842,yahoo:SHY
 2004-09,SHY,USD,53.6332,yahoo:SHY
 2004-10,SHY,USD,53.7917,yahoo:SHY
@@ -14872,6 +15131,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SHY,USD,81.646,yahoo:SHY
 2026-09,SHY,USD,81.2,yahoo:SHY
 2026-10,SHY,USD,81.7,yahoo:SHY
+2026-11,SHY,USD,81.7843,yahoo:SHY (atualização automática; conferido)
 2007-04,BND,USD,40.9334,yahoo:BND
 2007-05,BND,USD,40.6114,yahoo:BND
 2007-06,BND,USD,40.4849,yahoo:BND
@@ -15107,6 +15367,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BND,USD,71.987,yahoo:BND
 2026-09,BND,USD,70.15,yahoo:BND
 2026-10,BND,USD,71.56,yahoo:BND
+2026-11,BND,USD,71.6273,yahoo:BND (atualização automática; conferido)
 2004-08,AGG,USD,50.491,yahoo:AGG
 2004-09,AGG,USD,50.752,yahoo:AGG
 2004-10,AGG,USD,51.1919,yahoo:AGG
@@ -15374,6 +15635,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AGG,USD,97.073,yahoo:AGG
 2026-09,AGG,USD,94.54,yahoo:AGG
 2026-10,AGG,USD,96.36,yahoo:AGG
+2026-11,AGG,USD,96.5426,yahoo:AGG (atualização automática; conferido)
 2004-08,LQD,USD,45.7139,yahoo:LQD
 2004-09,LQD,USD,45.8562,yahoo:LQD
 2004-10,LQD,USD,46.3987,yahoo:LQD
@@ -15641,6 +15903,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,LQD,USD,105.766,yahoo:LQD
 2026-09,LQD,USD,102.18,yahoo:LQD
 2026-10,LQD,USD,104.27,yahoo:LQD
+2026-11,LQD,USD,104.37,yahoo:LQD (atualização automática; conferido)
 2007-04,HYG,USD,31.6001,yahoo:HYG
 2007-05,HYG,USD,31.718,yahoo:HYG
 2007-06,HYG,USD,30.7181,yahoo:HYG
@@ -15876,6 +16139,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,HYG,USD,79.375,yahoo:HYG
 2026-09,HYG,USD,77.21,yahoo:HYG
 2026-10,HYG,USD,77.43,yahoo:HYG
+2026-11,HYG,USD,77.0189,yahoo:HYG (atualização automática; conferido)
 2004-08,TIP,USD,52.0373,yahoo:TIP
 2004-09,TIP,USD,52.0803,yahoo:TIP
 2004-10,TIP,USD,52.6501,yahoo:TIP
@@ -16143,6 +16407,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TIP,USD,106.82,yahoo:TIP
 2026-09,TIP,USD,104.04,yahoo:TIP
 2026-10,TIP,USD,106.69,yahoo:TIP
+2026-11,TIP,USD,105.83,yahoo:TIP (atualização automática; conferido)
 2004-11,GLD,USD,45.12,yahoo:GLD
 2004-12,GLD,USD,43.8,yahoo:GLD
 2005-01,GLD,USD,42.22,yahoo:GLD
@@ -16407,6 +16672,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,GLD,USD,408.42,yahoo:GLD
 2026-09,GLD,USD,380.84,yahoo:GLD
 2026-10,GLD,USD,355.78,yahoo:GLD
+2026-11,GLD,USD,332.15,yahoo:GLD (atualização automática; conferido)
 2005-01,IAU,USD,8.454,yahoo:IAU
 2005-02,IAU,USD,8.722,yahoo:IAU
 2005-03,IAU,USD,8.576,yahoo:IAU
@@ -16669,6 +16935,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,IAU,USD,83.71,yahoo:IAU
 2026-09,IAU,USD,78.1,yahoo:IAU
 2026-10,IAU,USD,72.92,yahoo:IAU
+2026-11,IAU,USD,68.12,yahoo:IAU (atualização automática; conferido)
 2006-04,SLV,USD,13.812,yahoo:SLV
 2006-05,SLV,USD,12.628,yahoo:SLV
 2006-06,SLV,USD,11.139,yahoo:SLV
@@ -16916,6 +17183,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SLV,USD,60.13,yahoo:SLV
 2026-09,SLV,USD,54.51,yahoo:SLV
 2026-10,SLV,USD,44.6,yahoo:SLV
+2026-11,SLV,USD,38.8,yahoo:SLV (atualização automática; conferido)
 2024-01,IBIT,USD,24.3,yahoo:IBIT
 2024-02,IBIT,USD,35.42,yahoo:IBIT
 2024-03,IBIT,USD,40.47,yahoo:IBIT
@@ -16950,6 +17218,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,IBIT,USD,44.67,yahoo:IBIT
 2026-09,IBIT,USD,47.34,yahoo:IBIT
 2026-10,IBIT,USD,43.36,yahoo:IBIT
+2026-11,IBIT,USD,32.92,yahoo:IBIT (atualização automática; conferido)
 2012-01,URTH,USD,39.2455,yahoo:URTH
 2012-02,URTH,USD,41.7909,yahoo:URTH
 2012-03,URTH,USD,41.7757,yahoo:URTH
@@ -17128,6 +17397,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,URTH,USD,208.82,yahoo:URTH
 2026-09,URTH,USD,206.23,yahoo:URTH
 2026-10,URTH,USD,204.64,yahoo:URTH
+2026-11,URTH,USD,198.25,yahoo:URTH (atualização automática; conferido)
 2009-11,VCSH,USD,48.8918,yahoo:VCSH
 2009-12,VCSH,USD,48.7681,yahoo:VCSH
 2010-01,VCSH,USD,49.2647,yahoo:VCSH
@@ -17332,6 +17602,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VCSH,USD,78.227,yahoo:VCSH
 2026-09,VCSH,USD,77.25,yahoo:VCSH
 2026-10,VCSH,USD,77.89,yahoo:VCSH
+2026-11,VCSH,USD,77.9553,yahoo:VCSH (atualização automática; conferido)
 2007-05,BIL,USD,70.1623,yahoo:BIL
 2007-06,BIL,USD,70.4688,yahoo:BIL
 2007-07,BIL,USD,70.7504,yahoo:BIL
@@ -17566,6 +17837,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BIL,USD,91.38,yahoo:BIL
 2026-09,BIL,USD,91.64,yahoo:BIL
 2026-10,BIL,USD,91.7,yahoo:BIL
+2026-11,BIL,USD,91.9789,yahoo:BIL (atualização automática; conferido)
 2004-08,EWZ,USD,7.10972,yahoo:EWZ
 2004-09,EWZ,USD,7.74466,yahoo:EWZ
 2004-10,EWZ,USD,7.8491,yahoo:EWZ
@@ -17833,6 +18105,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,EWZ,USD,36.03,yahoo:EWZ
 2026-09,EWZ,USD,37.25,yahoo:EWZ
 2026-10,EWZ,USD,32.46,yahoo:EWZ
+2026-11,EWZ,USD,33.27,yahoo:EWZ (atualização automática; conferido)
 2004-08,AAPL,USD,0.515792,yahoo:AAPL
 2004-09,AAPL,USD,0.579499,yahoo:AAPL
 2004-10,AAPL,USD,0.783632,yahoo:AAPL
@@ -18100,6 +18373,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AAPL,USD,316.85,yahoo:AAPL
 2026-09,AAPL,USD,333.02,yahoo:AAPL
 2026-10,AAPL,USD,344.63,yahoo:AAPL
+2026-11,AAPL,USD,354.269,yahoo:AAPL (atualização automática; conferido)
 2004-08,MSFT,USD,16.7671,yahoo:MSFT
 2004-09,MSFT,USD,16.9821,yahoo:MSFT
 2004-10,MSFT,USD,17.1786,yahoo:MSFT
@@ -18367,6 +18641,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MSFT,USD,507.29,yahoo:MSFT
 2026-09,MSFT,USD,512.9,yahoo:MSFT
 2026-10,MSFT,USD,521.91,yahoo:MSFT
+2026-11,MSFT,USD,488.141,yahoo:MSFT (atualização automática; conferido)
 2004-08,NVDA,USD,0.0949754,yahoo:NVDA
 2004-09,NVDA,USD,0.110678,yahoo:NVDA
 2004-10,NVDA,USD,0.110297,yahoo:NVDA
@@ -19075,6 +19350,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,META,USD,571.889,yahoo:META
 2026-09,META,USD,725.18,yahoo:META
 2026-10,META,USD,614.99,yahoo:META
+2026-11,META,USD,633.47,yahoo:META (atualização automática; conferido)
 2004-08,BRK.B,USD,57.88,yahoo:BRK-B
 2004-09,BRK.B,USD,57.42,yahoo:BRK-B
 2004-10,BRK.B,USD,56.08,yahoo:BRK-B
@@ -19342,6 +19618,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BRK.B,USD,504.03,yahoo:BRK-B
 2026-09,BRK.B,USD,497.95,yahoo:BRK-B
 2026-10,BRK.B,USD,542.49,yahoo:BRK-B
+2026-11,BRK.B,USD,574.12,yahoo:BRK-B (atualização automática; conferido)
 2009-08,AVGO,USD,1.27504,yahoo:AVGO
 2009-09,AVGO,USD,1.19588,yahoo:AVGO
 2009-10,AVGO,USD,1.05086,yahoo:AVGO
@@ -19549,6 +19826,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AVGO,USD,369.667,yahoo:AVGO
 2026-09,AVGO,USD,351.19,yahoo:AVGO
 2026-10,AVGO,USD,326.08,yahoo:AVGO
+2026-11,AVGO,USD,324.3,yahoo:AVGO (atualização automática; conferido)
 2004-08,JPM,USD,22.0003,yahoo:JPM
 2004-09,JPM,USD,22.0837,yahoo:JPM
 2004-10,JPM,USD,21.6379,yahoo:JPM
@@ -19816,6 +20094,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,JPM,USD,354.253,yahoo:JPM
 2026-09,JPM,USD,329.188,yahoo:JPM
 2026-10,JPM,USD,337.04,yahoo:JPM
+2026-11,JPM,USD,322.31,yahoo:JPM (atualização automática; conferido)
 2008-03,V,USD,13.6785,yahoo:V
 2008-04,V,USD,18.3046,yahoo:V
 2008-05,V,USD,18.9429,yahoo:V
@@ -20040,6 +20319,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,V,USD,379.37,yahoo:V
 2026-09,V,USD,359.33,yahoo:V
 2026-10,V,USD,413.59,yahoo:V
+2026-11,V,USD,429.544,yahoo:V (atualização automática; conferido)
 2006-05,MA,USD,4.05774,yahoo:MA
 2006-06,MA,USD,4.33404,yahoo:MA
 2006-07,MA,USD,4.14172,yahoo:MA
@@ -20286,6 +20566,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MA,USD,588.418,yahoo:MA
 2026-09,MA,USD,550.635,yahoo:MA
 2026-10,MA,USD,638.01,yahoo:MA
+2026-11,MA,USD,663.77,yahoo:MA (atualização automática; conferido)
 2004-08,UNH,USD,25.2004,yahoo:UNH
 2004-09,UNH,USD,28.1004,yahoo:UNH
 2004-10,UNH,USD,27.5897,yahoo:UNH
@@ -20553,6 +20834,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,UNH,USD,387.027,yahoo:UNH
 2026-09,UNH,USD,367.08,yahoo:UNH
 2026-10,UNH,USD,406.97,yahoo:UNH
+2026-11,UNH,USD,355.13,yahoo:UNH (atualização automática; conferido)
 2004-08,XOM,USD,22.3235,yahoo:XOM
 2004-09,XOM,USD,23.4034,yahoo:XOM
 2004-10,XOM,USD,23.8343,yahoo:XOM
@@ -20820,6 +21102,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,XOM,USD,160.95,yahoo:XOM
 2026-09,XOM,USD,162.75,yahoo:XOM
 2026-10,XOM,USD,187.25,yahoo:XOM
+2026-11,XOM,USD,162.519,yahoo:XOM (atualização automática; conferido)
 2004-08,JNJ,USD,31.2448,yahoo:JNJ
 2004-09,JNJ,USD,30.293,yahoo:JNJ
 2004-10,JNJ,USD,31.3954,yahoo:JNJ
@@ -21087,6 +21370,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,JNJ,USD,265.85,yahoo:JNJ
 2026-09,JNJ,USD,264.74,yahoo:JNJ
 2026-10,JNJ,USD,273.2,yahoo:JNJ
+2026-11,JNJ,USD,272.311,yahoo:JNJ (atualização automática; conferido)
 2004-08,WMT,USD,11.4638,yahoo:WMT
 2004-09,WMT,USD,11.5791,yahoo:WMT
 2004-10,WMT,USD,11.7358,yahoo:WMT
@@ -21354,6 +21638,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,WMT,USD,104.87,yahoo:WMT
 2026-09,WMT,USD,103.92,yahoo:WMT
 2026-10,WMT,USD,123.51,yahoo:WMT
+2026-11,WMT,USD,130.03,yahoo:WMT (atualização automática; conferido)
 2004-08,PG,USD,30.2979,yahoo:PG
 2004-09,PG,USD,29.2964,yahoo:PG
 2004-10,PG,USD,27.8363,yahoo:PG
@@ -21621,6 +21906,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,PG,USD,144.166,yahoo:PG
 2026-09,PG,USD,144.325,yahoo:PG
 2026-10,PG,USD,161.57,yahoo:PG
+2026-11,PG,USD,172.96,yahoo:PG (atualização automática; conferido)
 2004-08,HD,USD,21.4399,yahoo:HD
 2004-09,HD,USD,22.9881,yahoo:HD
 2004-10,HD,USD,24.0906,yahoo:HD
@@ -21888,6 +22174,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,HD,USD,325.432,yahoo:HD
 2026-09,HD,USD,284.49,yahoo:HD
 2026-10,HD,USD,329.2,yahoo:HD
+2026-11,HD,USD,355.29,yahoo:HD (atualização automática; conferido)
 2004-08,COST,USD,27.4838,yahoo:COST
 2004-09,COST,USD,27.7108,yahoo:COST
 2004-10,COST,USD,32.0032,yahoo:COST
@@ -22422,6 +22709,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ORCL,USD,148.571,yahoo:ORCL
 2026-09,ORCL,USD,136.794,yahoo:ORCL
 2026-10,ORCL,USD,130.67,yahoo:ORCL
+2026-11,ORCL,USD,110.44,yahoo:ORCL (atualização automática; conferido)
 2004-08,NFLX,USD,0.199286,yahoo:NFLX
 2004-09,NFLX,USD,0.220286,yahoo:NFLX
 2004-10,NFLX,USD,0.135286,yahoo:NFLX
@@ -22689,6 +22977,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,NFLX,USD,81.05,yahoo:NFLX
 2026-09,NFLX,USD,69.58,yahoo:NFLX
 2026-10,NFLX,USD,62.08,yahoo:NFLX
+2026-11,NFLX,USD,61.58,yahoo:NFLX (atualização automática; conferido)
 2013-01,ABBV,USD,21.4506,yahoo:ABBV
 2013-02,ABBV,USD,21.5851,yahoo:ABBV
 2013-03,ABBV,USD,23.8418,yahoo:ABBV
@@ -22855,6 +23144,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ABBV,USD,254.855,yahoo:ABBV
 2026-09,ABBV,USD,259.994,yahoo:ABBV
 2026-10,ABBV,USD,294.89,yahoo:ABBV
+2026-11,ABBV,USD,291.1,yahoo:ABBV (atualização automática; conferido)
 2004-08,KO,USD,11.4911,yahoo:KO
 2004-09,KO,USD,10.3537,yahoo:KO
 2004-10,KO,USD,10.5114,yahoo:KO
@@ -23122,6 +23412,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,KO,USD,88.144,yahoo:KO
 2026-09,KO,USD,86.08,yahoo:KO
 2026-10,KO,USD,94.08,yahoo:KO
+2026-11,KO,USD,95.94,yahoo:KO (atualização automática; conferido)
 2004-08,PEP,USD,26.5659,yahoo:PEP
 2004-09,PEP,USD,25.9656,yahoo:PEP
 2004-10,PEP,USD,26.462,yahoo:PEP
@@ -23389,6 +23680,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,PEP,USD,138.857,yahoo:PEP
 2026-09,PEP,USD,126.72,yahoo:PEP
 2026-10,PEP,USD,137.34,yahoo:PEP
+2026-11,PEP,USD,142.19,yahoo:PEP (atualização automática; conferido)
 2004-08,BAC,USD,27.1078,yahoo:BAC
 2004-09,BAC,USD,26.3773,yahoo:BAC
 2004-10,BAC,USD,27.266,yahoo:BAC
@@ -23656,6 +23948,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BAC,USD,61.6256,yahoo:BAC
 2026-09,BAC,USD,54.43,yahoo:BAC
 2026-10,BAC,USD,50.01,yahoo:BAC
+2026-11,BAC,USD,48.64,yahoo:BAC (atualização automática; conferido)
 2004-08,CVX,USD,21.1679,yahoo:CVX
 2004-09,CVX,USD,23.2913,yahoo:CVX
 2004-10,CVX,USD,23.0394,yahoo:CVX
@@ -23923,6 +24216,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CVX,USD,206.14,yahoo:CVX
 2026-09,CVX,USD,204.21,yahoo:CVX
 2026-10,CVX,USD,235.52,yahoo:CVX
+2026-11,CVX,USD,213.75,yahoo:CVX (atualização automática; conferido)
 2004-08,MRK,USD,19.3221,yahoo:MRK
 2004-09,MRK,USD,14.2998,yahoo:MRK
 2004-10,MRK,USD,13.5675,yahoo:MRK
@@ -24190,6 +24484,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MRK,USD,146.893,yahoo:MRK
 2026-09,MRK,USD,145.31,yahoo:MRK
 2026-10,MRK,USD,149.52,yahoo:MRK
+2026-11,MRK,USD,142.16,yahoo:MRK (atualização automática; conferido)
 2004-08,ADBE,USD,22.9196,yahoo:ADBE
 2004-09,ADBE,USD,24.725,yahoo:ADBE
 2004-10,ADBE,USD,28.0036,yahoo:ADBE
@@ -24457,6 +24752,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ADBE,USD,292.79,yahoo:ADBE
 2026-09,ADBE,USD,239.94,yahoo:ADBE
 2026-10,ADBE,USD,250.23,yahoo:ADBE
+2026-11,ADBE,USD,226.43,yahoo:ADBE (atualização automática; conferido)
 2004-08,CRM,USD,3.18912,yahoo:CRM
 2004-09,CRM,USD,3.8343,yahoo:CRM
 2004-10,CRM,USD,4.98484,yahoo:CRM
@@ -24724,6 +25020,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CRM,USD,257.088,yahoo:CRM
 2026-09,CRM,USD,229.57,yahoo:CRM
 2026-10,CRM,USD,229.17,yahoo:CRM
+2026-11,CRM,USD,193.56,yahoo:CRM (atualização automática; conferido)
 2004-08,AMD,USD,11.43,yahoo:AMD
 2004-09,AMD,USD,13,yahoo:AMD
 2004-10,AMD,USD,16.82,yahoo:AMD
@@ -24991,6 +25288,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AMD,USD,470.72,yahoo:AMD
 2026-09,AMD,USD,611.76,yahoo:AMD
 2026-10,AMD,USD,504.8,yahoo:AMD
+2026-11,AMD,USD,427.78,yahoo:AMD (atualização automática; conferido)
 2004-08,TMO,USD,24.8097,yahoo:TMO
 2004-09,TMO,USD,25.518,yahoo:TMO
 2004-10,TMO,USD,27.388,yahoo:TMO
@@ -25258,6 +25556,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TMO,USD,616.627,yahoo:TMO
 2026-09,TMO,USD,675.05,yahoo:TMO
 2026-10,TMO,USD,697,yahoo:TMO
+2026-11,TMO,USD,687.9,yahoo:TMO (atualização automática; conferido)
 2004-08,MCD,USD,14.7089,yahoo:MCD
 2004-09,MCD,USD,15.2587,yahoo:MCD
 2004-10,MCD,USD,15.8684,yahoo:MCD
@@ -25525,6 +25824,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MCD,USD,261.68,yahoo:MCD
 2026-09,MCD,USD,230.94,yahoo:MCD
 2026-10,MCD,USD,258.12,yahoo:MCD
+2026-11,MCD,USD,278.42,yahoo:MCD (atualização automática; conferido)
 2004-08,CSCO,USD,11.9818,yahoo:CSCO
 2004-09,CSCO,USD,11.5603,yahoo:CSCO
 2004-10,CSCO,USD,12.2692,yahoo:CSCO
@@ -25792,6 +26092,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CSCO,USD,110.063,yahoo:CSCO
 2026-09,CSCO,USD,107.214,yahoo:CSCO
 2026-10,CSCO,USD,104.51,yahoo:CSCO
+2026-11,CSCO,USD,98.13,yahoo:CSCO (atualização automática; conferido)
 2004-08,ABT,USD,11.9728,yahoo:ABT
 2004-09,ABT,USD,12.1653,yahoo:ABT
 2004-10,ABT,USD,12.32,yahoo:ABT
@@ -26059,6 +26360,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ABT,USD,109.685,yahoo:ABT
 2026-09,ABT,USD,98.2253,yahoo:ABT
 2026-10,ABT,USD,106.2,yahoo:ABT
+2026-11,ABT,USD,106.23,yahoo:ABT (atualização automática; conferido)
 2004-08,DIS,USD,17.5164,yahoo:DIS
 2004-09,DIS,USD,17.5944,yahoo:DIS
 2004-10,DIS,USD,19.6776,yahoo:DIS
@@ -26326,6 +26628,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,DIS,USD,107.55,yahoo:DIS
 2026-09,DIS,USD,104.9,yahoo:DIS
 2026-10,DIS,USD,110.94,yahoo:DIS
+2026-11,DIS,USD,128.59,yahoo:DIS (atualização automática; conferido)
 2004-08,INTC,USD,12.2843,yahoo:INTC
 2004-09,INTC,USD,11.5746,yahoo:INTC
 2004-10,INTC,USD,12.844,yahoo:INTC
@@ -26593,6 +26896,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,INTC,USD,89.51,yahoo:INTC
 2026-09,INTC,USD,120.23,yahoo:INTC
 2026-10,INTC,USD,65.76,yahoo:INTC
+2026-11,INTC,USD,59.2,yahoo:INTC (atualização automática; conferido)
 2004-08,QCOM,USD,23.46,yahoo:QCOM
 2004-09,QCOM,USD,24.0704,yahoo:QCOM
 2004-10,QCOM,USD,25.6488,yahoo:QCOM
@@ -26860,6 +27164,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,QCOM,USD,169.557,yahoo:QCOM
 2026-09,QCOM,USD,184.04,yahoo:QCOM
 2026-10,QCOM,USD,164.79,yahoo:QCOM
+2026-11,QCOM,USD,170.73,yahoo:QCOM (atualização automática; conferido)
 2004-08,TXN,USD,11.8912,yahoo:TXN
 2004-09,TXN,USD,12.95,yahoo:TXN
 2004-10,TXN,USD,14.8948,yahoo:TXN
@@ -27127,6 +27432,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TXN,USD,259.643,yahoo:TXN
 2026-09,TXN,USD,278.73,yahoo:TXN
 2026-10,TXN,USD,300.84,yahoo:TXN
+2026-11,TXN,USD,284.44,yahoo:TXN (atualização automática; conferido)
 2004-08,NKE,USD,6.99049,yahoo:NKE
 2004-09,NKE,USD,7.32391,yahoo:NKE
 2004-10,NKE,USD,7.5572,yahoo:NKE
@@ -27394,6 +27700,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,NKE,USD,38.65,yahoo:NKE
 2026-09,NKE,USD,35.4,yahoo:NKE
 2026-10,NKE,USD,38.67,yahoo:NKE
+2026-11,NKE,USD,36.27,yahoo:NKE (atualização automática; conferido)
 2004-08,PFE,USD,12.1416,yahoo:PFE
 2004-09,PFE,USD,11.3723,yahoo:PFE
 2004-10,PFE,USD,10.7591,yahoo:PFE
@@ -27661,6 +27968,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,PFE,USD,28.46,yahoo:PFE
 2026-09,PFE,USD,28.52,yahoo:PFE
 2026-10,PFE,USD,30.52,yahoo:PFE
+2026-11,PFE,USD,29.0074,yahoo:PFE (atualização automática; conferido)
 2004-08,T,USD,4.16175,yahoo:T
 2004-09,T,USD,4.18757,yahoo:T
 2004-10,T,USD,4.13929,yahoo:T
@@ -27928,11 +28236,13 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,T,USD,25.6006,yahoo:T
 2026-09,T,USD,24.1273,yahoo:T
 2026-10,T,USD,21.41,yahoo:T
+2026-11,T,USD,23.1,yahoo:T (atualização automática; conferido)
 2026-06,SPCX,USD,170.86,yahoo:SPCX (conferido: Nasdaq)
 2026-07,SPCX,USD,108.37,yahoo:SPCX (conferido: Nasdaq)
 2026-08,SPCX,USD,143.69,yahoo:SPCX (conferido: Nasdaq)
 2026-09,SPCX,USD,150.86,yahoo:SPCX (conferido: Nasdaq)
 2026-10,SPCX,USD,134.72,yahoo:SPCX (conferido: Nasdaq)
+2026-11,SPCX,USD,137.92,yahoo:SPCX (atualização automática; conferido)
 2004-08,VZ,USD,11.3201,yahoo:VZ
 2004-09,VZ,USD,11.3576,yahoo:VZ
 2004-10,VZ,USD,11.3833,yahoo:VZ
@@ -28200,6 +28510,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,VZ,USD,49.2559,yahoo:VZ
 2026-09,VZ,USD,45.1693,yahoo:VZ
 2026-10,VZ,USD,44.73,yahoo:VZ
+2026-11,VZ,USD,47.25,yahoo:VZ (atualização automática; conferido)
 2004-08,IBM,USD,42.3407,yahoo:IBM
 2004-09,IBM,USD,42.8656,yahoo:IBM
 2004-10,IBM,USD,44.8705,yahoo:IBM
@@ -28467,6 +28778,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,IBM,USD,233.87,yahoo:IBM
 2026-09,IBM,USD,219.93,yahoo:IBM
 2026-10,IBM,USD,257.81,yahoo:IBM
+2026-11,IBM,USD,246.936,yahoo:IBM (atualização automática; conferido)
 2004-08,MS,USD,26.1534,yahoo:MS
 2004-09,MS,USD,25.4161,yahoo:MS
 2004-10,MS,USD,26.4726,yahoo:MS
@@ -28734,6 +29046,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MS,USD,212.029,yahoo:MS
 2026-09,MS,USD,186.942,yahoo:MS
 2026-10,MS,USD,184.3,yahoo:MS
+2026-11,MS,USD,172.13,yahoo:MS (atualização automática; conferido)
 2004-08,GS,USD,63.5857,yahoo:GS
 2004-09,GS,USD,66.1319,yahoo:GS
 2004-10,GS,USD,69.967,yahoo:GS
@@ -29001,6 +29314,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,GS,USD,1020.9,yahoo:GS
 2026-09,GS,USD,900.36,yahoo:GS
 2026-10,GS,USD,894.55,yahoo:GS
+2026-11,GS,USD,830.53,yahoo:GS (atualização automática; conferido)
 2004-08,CAT,USD,21.3061,yahoo:CAT
 2004-09,CAT,USD,23.5774,yahoo:CAT
 2004-10,CAT,USD,23.7242,yahoo:CAT
@@ -29268,6 +29582,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CAT,USD,795.578,yahoo:CAT
 2026-09,CAT,USD,808.866,yahoo:CAT
 2026-10,CAT,USD,622.75,yahoo:CAT
+2026-11,CAT,USD,572.28,yahoo:CAT (atualização automática; conferido)
 2004-08,BA,USD,36.4134,yahoo:BA
 2004-09,BA,USD,35.9951,yahoo:BA
 2004-10,BA,USD,34.7957,yahoo:BA
@@ -29535,6 +29850,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BA,USD,207.78,yahoo:BA
 2026-09,BA,USD,186.05,yahoo:BA
 2026-10,BA,USD,171.55,yahoo:BA
+2026-11,BA,USD,171.02,yahoo:BA (atualização automática; conferido)
 2015-07,PYPL,USD,38.2732,yahoo:PYPL
 2015-08,PYPL,USD,34.614,yahoo:PYPL
 2015-09,PYPL,USD,30.6977,yahoo:PYPL
@@ -29671,6 +29987,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,PYPL,USD,52.5352,yahoo:PYPL
 2026-09,PYPL,USD,52.53,yahoo:PYPL
 2026-10,PYPL,USD,57.01,yahoo:PYPL
+2026-11,PYPL,USD,59.16,yahoo:PYPL (atualização automática; conferido)
 2019-05,UBER,USD,40.41,yahoo:UBER
 2019-06,UBER,USD,46.38,yahoo:UBER
 2019-07,UBER,USD,42.14,yahoo:UBER
@@ -29761,6 +30078,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,UBER,USD,75.65,yahoo:UBER
 2026-09,UBER,USD,68.51,yahoo:UBER
 2026-10,UBER,USD,65.25,yahoo:UBER
+2026-11,UBER,USD,65.84,yahoo:UBER (atualização automática; conferido)
 2020-09,PLTR,USD,9.5,yahoo:PLTR
 2020-10,PLTR,USD,10.13,yahoo:PLTR
 2020-11,PLTR,USD,27.11,yahoo:PLTR
@@ -30102,6 +30420,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,TSM,USD,414.209,yahoo:TSM
 2026-09,TSM,USD,456.19,yahoo:TSM
 2026-10,TSM,USD,406.13,yahoo:TSM
+2026-11,TSM,USD,365.37,yahoo:TSM (atualização automática; conferido)
 2004-08,ASML,USD,12.1287,yahoo:ASML
 2004-09,ASML,USD,12.0631,yahoo:ASML
 2004-10,ASML,USD,13.3565,yahoo:ASML
@@ -30369,6 +30688,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ASML,USD,1693.78,yahoo:ASML
 2026-09,ASML,USD,1809.28,yahoo:ASML
 2026-10,ASML,USD,1565.9,yahoo:ASML
+2026-11,ASML,USD,1316.13,yahoo:ASML (atualização automática; conferido)
 2007-08,MELI,USD,27.2482,yahoo:MELI
 2007-09,MELI,USD,35.1359,yahoo:MELI
 2007-10,MELI,USD,43.2948,yahoo:MELI
@@ -30600,6 +30920,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,MELI,USD,1936.2,yahoo:MELI
 2026-09,MELI,USD,1728.53,yahoo:MELI
 2026-10,MELI,USD,1624.53,yahoo:MELI
+2026-11,MELI,USD,1542,yahoo:MELI (atualização automática; conferido)
 2021-12,NU,USD,9.38,yahoo:NU
 2022-01,NU,USD,7.42,yahoo:NU
 2022-02,NU,USD,7.65,yahoo:NU
@@ -30659,6 +30980,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,NU,USD,14.55,yahoo:NU
 2026-09,NU,USD,12.66,yahoo:NU
 2026-10,NU,USD,11.61,yahoo:NU
+2026-11,NU,USD,12.97,yahoo:NU (atualização automática; conferido)
 2017-11,ETH,USD,447.114,yahoo:ETH-USD
 2017-12,ETH,USD,756.733,yahoo:ETH-USD
 2018-01,ETH,USD,1118.31,yahoo:ETH-USD
@@ -30767,6 +31089,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,ETH,USD,2466.82,yahoo:ETH-USD
 2026-09,ETH,USD,2683.68,yahoo:ETH-USD
 2026-10,ETH,USD,2252.75,yahoo:ETH-USD
+2026-11,ETH,USD,1663.08,yahoo:ETH-USD (atualização automática; conferido)
 2004-08,AZO,USD,74.06,yahoo:AZO (conferido: Nasdaq)
 2004-09,AZO,USD,77.25,yahoo:AZO (conferido: Nasdaq)
 2004-10,AZO,USD,81.81,yahoo:AZO (conferido: Nasdaq)
@@ -31034,6 +31357,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,AZO,USD,2991.24,yahoo:AZO (conferido: Nasdaq)
 2026-09,AZO,USD,2830.02,yahoo:AZO (conferido: Nasdaq)
 2026-10,AZO,USD,3169.82,yahoo:AZO (conferido: Nasdaq)
+2026-11,AZO,USD,3266.23,yahoo:AZO (atualização automática; conferido)
 2024-04,GE,USD,159.458,yahoo:GE (conferido: Nasdaq)
 2024-05,GE,USD,162.73,yahoo:GE (conferido: Nasdaq)
 2024-06,GE,USD,156.65,yahoo:GE (conferido: Nasdaq)
@@ -31065,6 +31389,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,GE,USD,335.2,yahoo:GE (conferido: Nasdaq)
 2026-09,GE,USD,311.816,yahoo:GE (conferido: Nasdaq)
 2026-10,GE,USD,301.8,yahoo:GE (conferido: Nasdaq)
+2026-11,GE,USD,331.7,yahoo:GE (atualização automática; conferido)
 2004-08,SYK,USD,35.7539,yahoo:SYK (conferido: Nasdaq)
 2004-09,SYK,USD,37.9481,yahoo:SYK (conferido: Nasdaq)
 2004-10,SYK,USD,34.0097,yahoo:SYK (conferido: Nasdaq)
@@ -31332,6 +31657,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,SYK,USD,322.778,yahoo:SYK (conferido: Nasdaq)
 2026-09,SYK,USD,275.39,yahoo:SYK (conferido: Nasdaq)
 2026-10,SYK,USD,291.86,yahoo:SYK (conferido: Nasdaq)
+2026-11,SYK,USD,326.8,yahoo:SYK (atualização automática; conferido)
 2021-07,DUOL,USD,140.25,yahoo:DUOL (conferido: Nasdaq)
 2021-08,DUOL,USD,129.56,yahoo:DUOL (conferido: Nasdaq)
 2021-09,DUOL,USD,166.36,yahoo:DUOL (conferido: Nasdaq)
@@ -31396,6 +31722,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,DUOL,USD,148.36,yahoo:DUOL (conferido: Nasdaq)
 2026-09,DUOL,USD,142.4,yahoo:DUOL (conferido: Nasdaq)
 2026-10,DUOL,USD,131.59,yahoo:DUOL (conferido: Nasdaq)
+2026-11,DUOL,USD,151.73,yahoo:DUOL (atualização automática; conferido)
 2006-01,CMG,USD,0.9504,yahoo:CMG (conferido: Nasdaq)
 2006-02,CMG,USD,0.912,yahoo:CMG (conferido: Nasdaq)
 2006-03,CMG,USD,1.1078,yahoo:CMG (conferido: Nasdaq)
@@ -31646,6 +31973,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,CMG,USD,38.03,yahoo:CMG (conferido: Nasdaq)
 2026-09,CMG,USD,31.95,yahoo:CMG (conferido: Nasdaq)
 2026-10,CMG,USD,31.89,yahoo:CMG (conferido: Nasdaq)
+2026-11,CMG,USD,37.22,yahoo:CMG (atualização automática; conferido)
 2022-04,EE,USD,26.1962,yahoo:EE (conferido: Nasdaq)
 2022-05,EE,USD,25.847,yahoo:EE (conferido: Nasdaq)
 2022-06,EE,USD,19.3198,yahoo:EE (conferido: Nasdaq)
@@ -31701,6 +32029,7 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,EE,USD,39.62,yahoo:EE (conferido: Nasdaq)
 2026-09,EE,USD,32.13,yahoo:EE (conferido: Nasdaq)
 2026-10,EE,USD,35.36,yahoo:EE (conferido: Nasdaq)
+2026-11,EE,USD,36.6778,yahoo:EE (atualização automática; conferido)
 2018-07,BE,USD,23.05,yahoo:BE (conferido: Nasdaq)
 2018-08,BE,USD,29.95,yahoo:BE (conferido: Nasdaq)
 2018-09,BE,USD,34.08,yahoo:BE (conferido: Nasdaq)
@@ -31801,160 +32130,4 @@ mes,ativo,moeda,preco_ajustado,fonte
 2026-08,BE,USD,206.3,yahoo:BE (conferido: Nasdaq)
 2026-09,BE,USD,276.98,yahoo:BE (conferido: Nasdaq)
 2026-10,BE,USD,203.17,yahoo:BE (conferido: Nasdaq)
-2013-10,NOBL,USD,16.3169,yahoo:NOBL (conferido: Nasdaq)
-2013-11,NOBL,USD,16.5885,yahoo:NOBL (conferido: Nasdaq)
-2013-12,NOBL,USD,16.9311,yahoo:NOBL (conferido: Nasdaq)
-2014-01,NOBL,USD,16.1559,yahoo:NOBL (conferido: Nasdaq)
-2014-02,NOBL,USD,16.9157,yahoo:NOBL (conferido: Nasdaq)
-2014-03,NOBL,USD,17.093,yahoo:NOBL (conferido: Nasdaq)
-2014-04,NOBL,USD,17.2856,yahoo:NOBL (conferido: Nasdaq)
-2014-05,NOBL,USD,17.5746,yahoo:NOBL (conferido: Nasdaq)
-2014-06,NOBL,USD,17.8276,yahoo:NOBL (conferido: Nasdaq)
-2014-07,NOBL,USD,17.3404,yahoo:NOBL (conferido: Nasdaq)
-2014-08,NOBL,USD,18.021,yahoo:NOBL (conferido: Nasdaq)
-2014-09,NOBL,USD,18.011,yahoo:NOBL (conferido: Nasdaq)
-2014-10,NOBL,USD,18.7842,yahoo:NOBL (conferido: Nasdaq)
-2014-11,NOBL,USD,19.5379,yahoo:NOBL (conferido: Nasdaq)
-2014-12,NOBL,USD,19.5642,yahoo:NOBL (conferido: Nasdaq)
-2015-01,NOBL,USD,19.0256,yahoo:NOBL (conferido: Nasdaq)
-2015-02,NOBL,USD,19.9155,yahoo:NOBL (conferido: Nasdaq)
-2015-03,NOBL,USD,19.688,yahoo:NOBL (conferido: Nasdaq)
-2015-04,NOBL,USD,19.4842,yahoo:NOBL (conferido: Nasdaq)
-2015-05,NOBL,USD,19.7351,yahoo:NOBL (conferido: Nasdaq)
-2015-06,NOBL,USD,19.3788,yahoo:NOBL (conferido: Nasdaq)
-2015-07,NOBL,USD,19.8554,yahoo:NOBL (conferido: Nasdaq)
-2015-08,NOBL,USD,18.8668,yahoo:NOBL (conferido: Nasdaq)
-2015-09,NOBL,USD,18.4124,yahoo:NOBL (conferido: Nasdaq)
-2015-10,NOBL,USD,19.7626,yahoo:NOBL (conferido: Nasdaq)
-2015-11,NOBL,USD,19.8102,yahoo:NOBL (conferido: Nasdaq)
-2015-12,NOBL,USD,19.6499,yahoo:NOBL (conferido: Nasdaq)
-2016-01,NOBL,USD,19.2158,yahoo:NOBL (conferido: Nasdaq)
-2016-02,NOBL,USD,19.5783,yahoo:NOBL (conferido: Nasdaq)
-2016-03,NOBL,USD,20.9236,yahoo:NOBL (conferido: Nasdaq)
-2016-04,NOBL,USD,21.0916,yahoo:NOBL (conferido: Nasdaq)
-2016-05,NOBL,USD,21.2516,yahoo:NOBL (conferido: Nasdaq)
-2016-06,NOBL,USD,21.8597,yahoo:NOBL (conferido: Nasdaq)
-2016-07,NOBL,USD,22.3579,yahoo:NOBL (conferido: Nasdaq)
-2016-08,NOBL,USD,22.2374,yahoo:NOBL (conferido: Nasdaq)
-2016-09,NOBL,USD,21.9389,yahoo:NOBL (conferido: Nasdaq)
-2016-10,NOBL,USD,20.9294,yahoo:NOBL (conferido: Nasdaq)
-2016-11,NOBL,USD,21.6522,yahoo:NOBL (conferido: Nasdaq)
-2016-12,NOBL,USD,21.9385,yahoo:NOBL (conferido: Nasdaq)
-2017-01,NOBL,USD,22.0891,yahoo:NOBL (conferido: Nasdaq)
-2017-02,NOBL,USD,22.8989,yahoo:NOBL (conferido: Nasdaq)
-2017-03,NOBL,USD,22.9536,yahoo:NOBL (conferido: Nasdaq)
-2017-04,NOBL,USD,23.2925,yahoo:NOBL (conferido: Nasdaq)
-2017-05,NOBL,USD,23.4681,yahoo:NOBL (conferido: Nasdaq)
-2017-06,NOBL,USD,23.6776,yahoo:NOBL (conferido: Nasdaq)
-2017-07,NOBL,USD,23.9358,yahoo:NOBL (conferido: Nasdaq)
-2017-08,NOBL,USD,23.7842,yahoo:NOBL (conferido: Nasdaq)
-2017-09,NOBL,USD,24.5034,yahoo:NOBL (conferido: Nasdaq)
-2017-10,NOBL,USD,24.8537,yahoo:NOBL (conferido: Nasdaq)
-2017-11,NOBL,USD,25.9995,yahoo:NOBL (conferido: Nasdaq)
-2017-12,NOBL,USD,26.549,yahoo:NOBL (conferido: Nasdaq)
-2018-01,NOBL,USD,27.5025,yahoo:NOBL (conferido: Nasdaq)
-2018-02,NOBL,USD,26.151,yahoo:NOBL (conferido: Nasdaq)
-2018-03,NOBL,USD,25.9054,yahoo:NOBL (conferido: Nasdaq)
-2018-04,NOBL,USD,25.6474,yahoo:NOBL (conferido: Nasdaq)
-2018-05,NOBL,USD,25.8929,yahoo:NOBL (conferido: Nasdaq)
-2018-06,NOBL,USD,26.1189,yahoo:NOBL (conferido: Nasdaq)
-2018-07,NOBL,USD,27.3926,yahoo:NOBL (conferido: Nasdaq)
-2018-08,NOBL,USD,27.887,yahoo:NOBL (conferido: Nasdaq)
-2018-09,NOBL,USD,28.1366,yahoo:NOBL (conferido: Nasdaq)
-2018-10,NOBL,USD,26.5994,yahoo:NOBL (conferido: Nasdaq)
-2018-11,NOBL,USD,27.8881,yahoo:NOBL (conferido: Nasdaq)
-2018-12,NOBL,USD,25.6832,yahoo:NOBL (conferido: Nasdaq)
-2019-01,NOBL,USD,27.0705,yahoo:NOBL (conferido: Nasdaq)
-2019-02,NOBL,USD,28.3347,yahoo:NOBL (conferido: Nasdaq)
-2019-03,NOBL,USD,28.8578,yahoo:NOBL (conferido: Nasdaq)
-2019-04,NOBL,USD,29.3432,yahoo:NOBL (conferido: Nasdaq)
-2019-05,NOBL,USD,27.7295,yahoo:NOBL (conferido: Nasdaq)
-2019-06,NOBL,USD,29.699,yahoo:NOBL (conferido: Nasdaq)
-2019-07,NOBL,USD,29.9602,yahoo:NOBL (conferido: Nasdaq)
-2019-08,NOBL,USD,29.7804,yahoo:NOBL (conferido: Nasdaq)
-2019-09,NOBL,USD,30.8027,yahoo:NOBL (conferido: Nasdaq)
-2019-10,NOBL,USD,31.177,yahoo:NOBL (conferido: Nasdaq)
-2019-11,NOBL,USD,32.1367,yahoo:NOBL (conferido: Nasdaq)
-2019-12,NOBL,USD,32.7178,yahoo:NOBL (conferido: Nasdaq)
-2020-01,NOBL,USD,31.8651,yahoo:NOBL (conferido: Nasdaq)
-2020-02,NOBL,USD,29.1166,yahoo:NOBL (conferido: Nasdaq)
-2020-03,NOBL,USD,25.1207,yahoo:NOBL (conferido: Nasdaq)
-2020-04,NOBL,USD,27.6994,yahoo:NOBL (conferido: Nasdaq)
-2020-05,NOBL,USD,29.1499,yahoo:NOBL (conferido: Nasdaq)
-2020-06,NOBL,USD,29.5161,yahoo:NOBL (conferido: Nasdaq)
-2020-07,NOBL,USD,31.0105,yahoo:NOBL (conferido: Nasdaq)
-2020-08,NOBL,USD,32.2727,yahoo:NOBL (conferido: Nasdaq)
-2020-09,NOBL,USD,31.8029,yahoo:NOBL (conferido: Nasdaq)
-2020-10,NOBL,USD,31.1902,yahoo:NOBL (conferido: Nasdaq)
-2020-11,NOBL,USD,34.9193,yahoo:NOBL (conferido: Nasdaq)
-2020-12,NOBL,USD,35.4502,yahoo:NOBL (conferido: Nasdaq)
-2021-01,NOBL,USD,34.7224,yahoo:NOBL (conferido: Nasdaq)
-2021-02,NOBL,USD,35.7254,yahoo:NOBL (conferido: Nasdaq)
-2021-03,NOBL,USD,38.4517,yahoo:NOBL (conferido: Nasdaq)
-2021-04,NOBL,USD,40.1323,yahoo:NOBL (conferido: Nasdaq)
-2021-05,NOBL,USD,41.1174,yahoo:NOBL (conferido: Nasdaq)
-2021-06,NOBL,USD,40.5959,yahoo:NOBL (conferido: Nasdaq)
-2021-07,NOBL,USD,41.4649,yahoo:NOBL (conferido: Nasdaq)
-2021-08,NOBL,USD,42.2398,yahoo:NOBL (conferido: Nasdaq)
-2021-09,NOBL,USD,39.8386,yahoo:NOBL (conferido: Nasdaq)
-2021-10,NOBL,USD,42.2101,yahoo:NOBL (conferido: Nasdaq)
-2021-11,NOBL,USD,41.4676,yahoo:NOBL (conferido: Nasdaq)
-2021-12,NOBL,USD,44.4749,yahoo:NOBL (conferido: Nasdaq)
-2022-01,NOBL,USD,42.6584,yahoo:NOBL (conferido: Nasdaq)
-2022-02,NOBL,USD,41.553,yahoo:NOBL (conferido: Nasdaq)
-2022-03,NOBL,USD,43.1545,yahoo:NOBL (conferido: Nasdaq)
-2022-04,NOBL,USD,41.6767,yahoo:NOBL (conferido: Nasdaq)
-2022-05,NOBL,USD,41.804,yahoo:NOBL (conferido: Nasdaq)
-2022-06,NOBL,USD,38.9922,yahoo:NOBL (conferido: Nasdaq)
-2022-07,NOBL,USD,41.5503,yahoo:NOBL (conferido: Nasdaq)
-2022-08,NOBL,USD,40.3946,yahoo:NOBL (conferido: Nasdaq)
-2022-09,NOBL,USD,36.6979,yahoo:NOBL (conferido: Nasdaq)
-2022-10,NOBL,USD,40.4797,yahoo:NOBL (conferido: Nasdaq)
-2022-11,NOBL,USD,43.3619,yahoo:NOBL (conferido: Nasdaq)
-2022-12,NOBL,USD,41.5745,yahoo:NOBL (conferido: Nasdaq)
-2023-01,NOBL,USD,42.9189,yahoo:NOBL (conferido: Nasdaq)
-2023-02,NOBL,USD,41.9071,yahoo:NOBL (conferido: Nasdaq)
-2023-03,NOBL,USD,42.3203,yahoo:NOBL (conferido: Nasdaq)
-2023-04,NOBL,USD,43.2154,yahoo:NOBL (conferido: Nasdaq)
-2023-05,NOBL,USD,40.6644,yahoo:NOBL (conferido: Nasdaq)
-2023-06,NOBL,USD,43.949,yahoo:NOBL (conferido: Nasdaq)
-2023-07,NOBL,USD,45.0865,yahoo:NOBL (conferido: Nasdaq)
-2023-08,NOBL,USD,44.033,yahoo:NOBL (conferido: Nasdaq)
-2023-09,NOBL,USD,41.5116,yahoo:NOBL (conferido: Nasdaq)
-2023-10,NOBL,USD,40.063,yahoo:NOBL (conferido: Nasdaq)
-2023-11,NOBL,USD,42.707,yahoo:NOBL (conferido: Nasdaq)
-2023-12,NOBL,USD,44.9385,yahoo:NOBL (conferido: Nasdaq)
-2024-01,NOBL,USD,44.726,yahoo:NOBL (conferido: Nasdaq)
-2024-02,NOBL,USD,45.9439,yahoo:NOBL (conferido: Nasdaq)
-2024-03,NOBL,USD,48.0563,yahoo:NOBL (conferido: Nasdaq)
-2024-04,NOBL,USD,45.8006,yahoo:NOBL (conferido: Nasdaq)
-2024-05,NOBL,USD,46.464,yahoo:NOBL (conferido: Nasdaq)
-2024-06,NOBL,USD,45.8136,yahoo:NOBL (conferido: Nasdaq)
-2024-07,NOBL,USD,48.1727,yahoo:NOBL (conferido: Nasdaq)
-2024-08,NOBL,USD,49.9503,yahoo:NOBL (conferido: Nasdaq)
-2024-09,NOBL,USD,51.1301,yahoo:NOBL (conferido: Nasdaq)
-2024-10,NOBL,USD,49.5449,yahoo:NOBL (conferido: Nasdaq)
-2024-11,NOBL,USD,51.9491,yahoo:NOBL (conferido: Nasdaq)
-2024-12,NOBL,USD,47.956,yahoo:NOBL (conferido: Nasdaq)
-2025-01,NOBL,USD,49.3048,yahoo:NOBL (conferido: Nasdaq)
-2025-02,NOBL,USD,50.1238,yahoo:NOBL (conferido: Nasdaq)
-2025-03,NOBL,USD,49.4506,yahoo:NOBL (conferido: Nasdaq)
-2025-04,NOBL,USD,47.5245,yahoo:NOBL (conferido: Nasdaq)
-2025-05,NOBL,USD,48.5747,yahoo:NOBL (conferido: Nasdaq)
-2025-06,NOBL,USD,49.002,yahoo:NOBL (conferido: Nasdaq)
-2025-07,NOBL,USD,49.5227,yahoo:NOBL (conferido: Nasdaq)
-2025-08,NOBL,USD,51.0117,yahoo:NOBL (conferido: Nasdaq)
-2025-09,NOBL,USD,50.4244,yahoo:NOBL (conferido: Nasdaq)
-2025-10,NOBL,USD,49.7053,yahoo:NOBL (conferido: Nasdaq)
-2025-11,NOBL,USD,51.4225,yahoo:NOBL (conferido: Nasdaq)
-2025-12,NOBL,USD,51.2355,yahoo:NOBL (conferido: Nasdaq)
-2026-01,NOBL,USD,54.1402,yahoo:NOBL (conferido: Nasdaq)
-2026-02,NOBL,USD,56.4147,yahoo:NOBL (conferido: Nasdaq)
-2026-03,NOBL,USD,52.4453,yahoo:NOBL (conferido: Nasdaq)
-2026-04,NOBL,USD,53.6277,yahoo:NOBL (conferido: Nasdaq)
-2026-05,NOBL,USD,53.0934,yahoo:NOBL (conferido: Nasdaq)
-2026-06,NOBL,USD,55.8751,yahoo:NOBL (conferido: Nasdaq)
-2026-07,NOBL,USD,56.7904,yahoo:NOBL (conferido: Nasdaq)
-2026-08,NOBL,USD,57.5764,yahoo:NOBL (conferido: Nasdaq)
-2026-09,NOBL,USD,54.1,yahoo:NOBL (conferido: Nasdaq)
-2026-10,NOBL,USD,59.13,yahoo:NOBL (conferido: Nasdaq)
+2026-11,BE,USD,192.42,yahoo:BE (atualização automática; conferido)
